@@ -93,14 +93,15 @@ def fetch_m3u_channels_and_save(urls, output_file_path, group_filter_keywords=No
 if __name__ == "__main__":
     urls = [
         #'https://raw.githubusercontent.com/judy-gotv/iptv/refs/heads/main/litv.m3u',
-        'https://tv123.cc.cd/tv.m3u',
+        #'https://tv123.cc.cd/tv.m3u',
+        "https://iptv.445569.xyz/live.m3u",
     ]
     
     output_file_path = "TMP/TMP.txt"
     
     # ====== 在这里配置过滤关键词 ======
     # 组过滤：只要group名称包含这些词的组，整个组都被过滤
-    GROUP_FILTER_KEYWORDS = ["节点","免費","四季"]
+    GROUP_FILTER_KEYWORDS = ["节点","免費","四季","TG","梯","内网"]
     
     # 行过滤：只要频道名称包含这些词的行，就被过滤
     LINE_FILTER_KEYWORDS = ["更新"]
