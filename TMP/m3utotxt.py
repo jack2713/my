@@ -104,7 +104,7 @@ if __name__ == "__main__":
     GROUP_FILTER_KEYWORDS = ["节点","免費","四季","TG","梯","内网","赛事","移动"]
     
     # 行过滤：只要频道名称包含这些词的行，就被过滤
-    LINE_FILTER_KEYWORDS = ["更新","yshipin"]
+    LINE_FILTER_KEYWORDS = ["更新","yshipin","baheyi"]
     
     fetch_m3u_channels_and_save(
         urls, 
