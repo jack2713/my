@@ -157,7 +157,7 @@ if __name__ == "__main__":
     output_file_path = "TMP/TMP.txt"
 
     # 组过滤：源内 group-title 命中这些词的整组丢弃
-    GROUP_FILTER_KEYWORDS = ["节点", "免費", "四季", "TG", "梯", "内网", "赛事", "移动", "直播"]
+    GROUP_FILTER_KEYWORDS = ["节点", "免費", "四季", "TG", "梯", "内网", "赛事", "移动", "直播","日本","收藏"]
 
     # 行过滤：tvg-name / 显示名 / EXTINF 整行 / URL 任一命中即丢弃
     LINE_FILTER_KEYWORDS = ["更新", "yshipin", "baheyi"]
