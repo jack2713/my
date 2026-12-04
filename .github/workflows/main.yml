@@ -4,7 +4,7 @@ name: sync myb
 on:
   schedule:
     # 每2小时运行一次
-    - cron: '0 */3 * * *'
+    - cron: '17 */3 * * *' 
   workflow_dispatch: # 允许手动触发
 
 permissions:
