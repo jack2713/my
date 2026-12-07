@@ -4285,15 +4285,18 @@ like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="General",101tv Antequer
 like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="General",101tv Cadiz (720p) [Geo-blocked],https://liveingesta318.cdnmedia.tv/101weblive/smil:CADIZ.smil/playlist.m3u8
 like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="General",101tv Sevilla (720p) [Geo-blocked],https://liveingesta318.cdnmedia.tv/101televisionlive/smil:sevillaott.smil/playlist.m3u8
 A Nove TV,https://cloud.streamingconnect.tv/hls/anove/anove.m3u8
+Ahora TV (Spain),https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8
 Antena 3 Internacional (1080p),http://138.59.177.78:9999/play/a08q/index.m3u8
 Arabi TV (1080p),https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
 BCN Gospel TV HD (720p),https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8
 BurrianaTeVe (1080p),https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8
 Canal Luz Television (720p),https://5f71743aa95e4.streamlock.net:1936/CanalLuz/enDirecto/playlist.m3u8
 Fuengirola TV (720p),https://streaming004.gestec-video.com/hls/FTV.m3u8
+Goierri Irrati Telebista,https://streaming.gitb.eus/hls/z.m3u8
 Huelva Conecta TV,https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8
 La 8 Mediterraneo (1080p),https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 RNE para todos (720p),https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
+Telemino (1080p),https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8
 Tenerife Plus TV,https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
 TV BRICS Spanish (1080p),https://espbrics.mediacdn.ru/cdn/brics/spanish/playlist.m3u8
 TVG2 (720p) [Geo-blocked],https://crtvg-tvg2.flumotion.cloud/playlist.m3u8
@@ -11094,6 +11097,7 @@ La 1 Catalunya (720p) [Geo-blocked],https://rtvelivestream.rtve.es/rtvesec/cat/l
 La 2 (720p),https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8
 La 2 Canarias (720p),https://ztnr.rtve.es/ztnr/5468585.m3u8
 La 2 Catalunya (720p),https://ztnr.rtve.es/ztnr/3987218.m3u8
+Canal 4 Tenerife,https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8
 Canal 10 Emporda (360p) [Not 24/7],https://ventdelnord.tv:8080/escala/directe.m3u8
 Canal 25 TV (1080p),https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8
 Canal 33 Madrid (720p),https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
