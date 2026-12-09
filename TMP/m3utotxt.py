@@ -153,6 +153,7 @@ if __name__ == "__main__":
         ("https://iptv.445569.xyz/live.m3u", "iptv4"),
         ("https://tv.ygo233.top/", "tvgo"),
         ("https://raw.githubusercontent.com/patshin/cn-world-iptv/refs/heads/main/docs/live.m3u","杂乱"),
+        ("https://raw.githubusercontent.com/jamsluuuuu/iptv/refs/heads/main/china-hk-mo-tw-live.m3u","CHT"),
     ]
 
     output_file_path = "TMP/TMP.txt"
