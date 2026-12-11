@@ -1,8 +1,10 @@
 iptv4,#genre#
-澳NBL 伊拉瓦拉老鹰 vs 塔斯马尼亚跳伞蚁 - 直播5,https://hello.ooo0ooo.top/live/3925939.m3u8
-澳NBL 伊拉瓦拉老鹰 vs 塔斯马尼亚跳伞蚁 - 原声3,https://pul-tenm.gkykp.com/live/hd-en-2-3925939.m3u8?txSecret=564299f464e0018646215adc49f6fce6&txTime=6B1BCD60
-韩篮甲 大邱石油公社飞马 vs 原州东浦新世代 - 直播8,https://hello.ooo0ooo.top/live/3933756.m3u8
-韩篮甲 大邱石油公社飞马 vs 原州东浦新世代 - 原声1,https://pul-tenm.gkykp.com/live/sd-2-3933756.m3u8?txSecret=050aceabd71c128039e3a1fb17591089&txTime=6B1BCD60
+NBA 火箭 vs 快船 - 中文解说19,https://hdl4.hzzdkj.cn/live/54978538.m3u8
+NBA 火箭 vs 快船 - 直播16,https://hello.ooo0ooo.top/live/3962054.m3u8
+NBA 火箭 vs 快船 - 原声2,https://pul-tenm.gkykp.com/live/hd-en-2-3962054.m3u8?txSecret=f4035ed7ff4b4774a53933ca3ea371f4&txTime=6B1CCA81
+NBA 爵士 vs 湖人 - 中文解说17,https://hdl4.hzzdkj.cn/live/59204987.m3u8
+NBA 爵士 vs 湖人 - 直播15,https://hello.ooo0ooo.top/live/3962055.m3u8
+NBA 爵士 vs 湖人 - 原声4,https://pul-tenm.gkykp.com/live/hd-en-2-3962055.m3u8?txSecret=8567cc649e3d80a6ebed04df3fac558e&txTime=6B1CCA09
 CCTV1综合,http://8.137.121.66:20241/608807420
 CCTV2财经,http://8.137.121.66:20241/631780532
 CCTV3综艺,http://8.137.121.66:20241/624878271
@@ -1432,10 +1434,7 @@ CCTV卫生健康,https://tv.ygo233.top/relay/ysp-vip-cctvwsjk.m3u8
 大连新闻综合,https://tv.ygo233.top/proxy/dalian-7.m3u8
 大连生活,https://tv.ygo233.top/proxy/dalian-8.m3u8
 大连文体,https://tv.ygo233.top/proxy/dalian-9.m3u8
-辽宁都市,https://tv.ygo233.top/proxy/liaoning-10d3de0d03c62e85a1a281bbde8b6952.m3u8
 辽宁影视剧,https://tv.ygo233.top/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
-辽宁生活,https://tv.ygo233.top/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
-辽宁体育休闲,https://tv.ygo233.top/proxy/liaoning-e0bb9a7fd9afa954658bc50d0681cd49.m3u8
 家庭理财,https://tv.ygo233.top/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 金普新闻综合,https://tv.ygo233.top/relay/gdy-1066-1332.m3u8
 广东卫视,https://tv.ygo233.top/proxy/gdtv-43.m3u8
@@ -1484,14 +1483,14 @@ GRTN生活,https://tv.ygo233.top/proxy/gdtv-102.m3u8
 厦视三套,https://tv.ygo233.top/proxy/fjtv-xiamen-18.m3u8
 福州综合,http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 福州生活,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-漳州新闻综合,https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=d51edc2a1796906062
-三明综合,https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=f655c55d1796906062
-泉州新闻综合,https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=401260cb1796906062
-南平综合,https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=e54eec331796906062
-龙岩综合,https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=271e7cfa1796906062
-莆田新闻综合,https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=40fa2ff61796906062
-平潭综合,https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=a7d3c6ed1796906062
-宁德新闻综合,https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=bc10be9d1796906062
+漳州新闻综合,https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=a0a28cc91796971763
+三明综合,https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=2aa5834d1796971763
+泉州新闻综合,https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=39725fdf1796971763
+南平综合,https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=33eab70d1796971763
+龙岩综合,https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=ca88cbf01796971763
+莆田新闻综合,https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=9bace4001796971763
+平潭综合,https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=445ba9591796971763
+宁德新闻综合,https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=3d75a4041796971763
 泉州新闻综合,https://tv.ygo233.top/proxy/quanzhou-news-tv.m3u8
 泉州闽南语,https://tv.ygo233.top/proxy/quanzhou-minnan-tv.m3u8
 晋江电视台,https://live.ijjnews.com/jjtv/sd/live.m3u8
@@ -1594,7 +1593,6 @@ GRTN生活,https://tv.ygo233.top/proxy/gdtv-102.m3u8
 富阳新闻综合,https://tv.ygo233.top/relay/gdy-1181-1482.m3u8
 临平新闻,https://tv.ygo233.top/relay/gdy-2513-3767.m3u8
 建德综合,https://tv.ygo233.top/relay/gdy-187-1176.m3u8
-乐清综合,https://tv.ygo233.top/relay/gdy-170-1356.m3u8
 乐清新闻,https://tv.ygo233.top/relay/gdy-171-1356.m3u8
 永嘉新闻综合,https://tv.ygo233.top/relay/gdy-1335-2768.m3u8
 仙居新闻综合,https://tv.ygo233.top/relay/gdy-1603-2515.m3u8
