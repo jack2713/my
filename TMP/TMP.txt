@@ -1,10 +1,11 @@
 iptv4,#genre#
-NBA 火箭 vs 快船 - 中文解说19,https://hdl4.hzzdkj.cn/live/54978538.m3u8
-NBA 火箭 vs 快船 - 直播16,https://hello.ooo0ooo.top/live/3962054.m3u8
-NBA 火箭 vs 快船 - 原声2,https://pul-tenm.gkykp.com/live/hd-en-2-3962054.m3u8?txSecret=f4035ed7ff4b4774a53933ca3ea371f4&txTime=6B1CCA81
-NBA 爵士 vs 湖人 - 中文解说17,https://hdl4.hzzdkj.cn/live/59204987.m3u8
-NBA 爵士 vs 湖人 - 直播15,https://hello.ooo0ooo.top/live/3962055.m3u8
-NBA 爵士 vs 湖人 - 原声4,https://pul-tenm.gkykp.com/live/hd-en-2-3962055.m3u8?txSecret=8567cc649e3d80a6ebed04df3fac558e&txTime=6B1CCA09
+印班超 班加罗尔联 vs 班加罗尔B队 - 直播1,https://hello.ooo0ooo.top/live/4675857.m3u8
+澳NBL 新西兰破坏者 vs 悉尼国王 - 直播6,https://hello.ooo0ooo.top/live/3925938.m3u8
+澳NBL 新西兰破坏者 vs 悉尼国王 - 原声7,https://pul-tenm.gkykp.com/live/hd-en-2-3925938.m3u8?txSecret=6304f8b6c0ad26d2f57924244e887a32&txTime=6B1CF258
+澳女篮 UC首都女篮 vs 阿德莱德闪电女篮 - 直播9,https://hello.ooo0ooo.top/live/3925806.m3u8
+澳女篮 UC首都女篮 vs 阿德莱德闪电女篮 - 原声3,https://pul-tenm.gkykp.com/live/sd-2-3925806.m3u8?txSecret=f02fdfd22c7c3d9e3e9080b90a9f94ed&txTime=6B1CF258
+澳女联 阿德莱德联女足 vs 悉尼FC女足 - 直播3,https://hello.ooo0ooo.top/live/4625699.m3u8
+澳女联 阿德莱德联女足 vs 悉尼FC女足 - 原声1,https://pul-tenm.gkykp.com/live/hd-en-1-4625699.m3u8?txSecret=e25f15378150fb74c2a96a159e121e2d&txTime=6B1CF258
 CCTV1综合,http://8.137.121.66:20241/608807420
 CCTV2财经,http://8.137.121.66:20241/631780532
 CCTV3综艺,http://8.137.121.66:20241/624878271
@@ -1435,6 +1436,7 @@ CCTV卫生健康,https://tv.ygo233.top/relay/ysp-vip-cctvwsjk.m3u8
 大连生活,https://tv.ygo233.top/proxy/dalian-8.m3u8
 大连文体,https://tv.ygo233.top/proxy/dalian-9.m3u8
 辽宁影视剧,https://tv.ygo233.top/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
+辽宁北方,https://tv.ygo233.top/proxy/liaoning-8e95535378bd3e5f7494bc23ab1cb117.m3u8
 家庭理财,https://tv.ygo233.top/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 金普新闻综合,https://tv.ygo233.top/relay/gdy-1066-1332.m3u8
 广东卫视,https://tv.ygo233.top/proxy/gdtv-43.m3u8
@@ -1813,7 +1815,6 @@ China Travel,https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287
 西藏影视文化,https://tv.ygo233.top/relay/xizang-film-culture.m3u8
 杂乱,#genre#
 CGTN Documentary,https://english-livebkali.cgtn.com/live/doccgtn.m3u8
-CGTN Global Business,https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
 CGTN 环球新闻,https://english-livebkali.cgtn.com/live/encgtn.m3u8
 China Travel,https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 Discovering China 发现中国,https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
@@ -1871,8 +1872,6 @@ ABC 20/20,https://d4bq78o8d5tf5.cloudfront.net/ABC_2020.m3u8
 NBC LX Home,https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
 The Pet Collective,https://live-content.xumo.com/115/content/XM0JOD2XSN0R71/22472767/master.m3u8
 Top Gear,https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/720p-en-cc/index.m3u8
-Hallmark Romance,https://crwn-nsrc.akamaized.net/hls/playlist_3.m3u8
-Hallmark Christmas,https://crwn-christmas.akamaized.net/hls/playlist_3.m3u8
 CW FOREVER,https://d1sknsnbkyvie.cloudfront.net/playlist.m3u8
 CW Gold,https://d1d726ny1vain2.cloudfront.net/playlist.m3u8
 BUZZR,https://buzzrota-ono.amagi.tv/playlist720p.m3u8
@@ -1881,7 +1880,6 @@ CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index
 NHK World-Japan,https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 Arirang TV,https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/chunklist_b1256000_sleng.m3u8
 ABC News Australia,https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_7.m3u8
-CNA Originals,https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
 BBC News,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
 France 24 English,https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
 Al Jazeera English,https://live-hls-apps-aje-fa.getaj.net/AJE/03.m3u8
@@ -2299,3 +2297,84 @@ TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 民视新闻,http://211.72.174.95:8117/0.ts
 民视,http://211.72.174.95:8115/0.ts
 中视经典,http://167.88.62.43:64008/0.ts
+CWI,#genre#
+CGTN Documentary,https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+CGTN 环球新闻,https://english-livebkali.cgtn.com/live/encgtn.m3u8
+China Travel,https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+Discovering China 发现中国,https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
+浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
+东方卫视,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8
+内蒙古卫视,https://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+陕西卫视,http://by4.nty.tv189.cn/live/tm-yssxws-4000k.m3u8
+吉林卫视,http://stream4.jlntv.cn:80/jlwshd/playlist.m3u8
+山东教育卫视,https://livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/playlist.m3u8
+湖南卫视,https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+延边卫视,https://srs.iyb983.cn/video/CYS/index.m3u8
+江苏公共·新闻,https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
+洛阳新闻综合,https://live.lytv.com.cn/live/LYTV1.m3u8
+洛阳文旅,https://live.lytv.com.cn/live/LYTV3.m3u8
+哈尔滨影视,https://stream.hrbtv.net/yspd/playlist.m3u8
+东莞新闻综合,https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8
+吴江新闻综合,https://ctlive2.wjdaily.com/wjtv/ch1.m3u8
+Reuters TV,https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist576P.m3u8
+Cheddar News,https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/918e26b3-21a2-4d90-acde-daa6fef26e9a/2.m3u8
+Bon Appétit,https://bonappetit-samsung.amagi.tv/480p-vtt/index.m3u8
+LiveNOW from FOX,https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
+Newsmax 2,https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist480P.m3u8
+WeatherNation,https://d2ferbiwcx1539.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/487c9da6-f060-478c-a9dc-f88442f8dd3e/0.m3u8
+Newsmax TV,https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/1.m3u8
+NBC 5 Dallas-Fort Worth News,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/ac540701-f02e-4c80-8ad4-91b6cbed85ff/0.m3u8
+NBC 6 South Florida News,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/06db7e28-5572-4161-a258-2212df814d06/0.m3u8
+NBC 4 New York News,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/389bcc54-f15b-4970-97a2-2ed72385d8c9/0.m3u8
+NBC 5 Chicago News,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/4cd4ce56-cd96-47eb-9fb3-e26d8c819031/0.m3u8
+NBC Bay Area News,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/aab92ad9-25b8-4a53-9457-436a9e2fa0e6/0.m3u8
+NBC 4 Washington News,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/477194fd-228e-4ce7-bacb-49bb4433767c/0.m3u8
+NBC 10 Boston News,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/8e9a9087-2e68-45a0-9064-cce26bdadfb5/0.m3u8
+NBC 10 Philadelphia News,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/38ce9b5d-f870-4b94-aa8b-ff2db60ab814/0.m3u8
+NBC 4 Los Angeles News,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/56cf6ca2-62a8-44bc-a3c4-8c7f0453dc61/0.m3u8
+NBC Connecticut News,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/d622dbc9-bb24-4189-bf5f-abb722c1c33b/0.m3u8
+NBC 7 San Diego News,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/67e70caf-0636-4014-b055-baedbe2ed721/0.m3u8
+NBC Sports NOW,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/d0b22578-f0ab-47aa-bc27-6f4ea1eff3bc/0.m3u8
+ESPN8: The Ocho,https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+PGA TOUR,https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
+Women's Sports Network,https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
+Outside TV,https://outsidetv-firetv.amagi.tv/480p-en-cc/index.m3u8
+FOX Sports FAST,https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports480p.m3u8
+Bowling TV,https://bbb-bowl-streamstak.otteravision.com/bbb/bowl/bowl.m3u8
+PBS Antiques Roadshow,https://amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv/480p-cc/index.m3u8
+NASA+,https://ee119c17e6ed643893ff6ae377fe0693.7wzuvg.channel-assembly.mediatailor.us-east-1.amazonaws.com/v1/channel/NASAPrime/NASAPlus/5.m3u8
+Outdoor America,https://d1e354daam8g5r.cloudfront.net/playlist.m3u8
+TODAY All Day,https://d37kx062o4ii0p.cloudfront.net/master.m3u8
+Dateline 24/7,https://dz59iptwz5rxs.cloudfront.net/live/master_1.m3u8
+The Design Network,https://d4483wsd7yl91.cloudfront.net/480p-en-webvtt/index.m3u8
+Homeful,https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/2eb17dd4-c9d8-4543-a7b9-55050eb86447/2.m3u8
+CNN Originals,https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/fe70e8cb-1a94-4e7c-87b5-9c235cad64f6/2.m3u8
+This Old House,https://live-content.xumo.com/283/content/XM0W79FVR42OKR/26093242/3.m3u8
+ABC 20/20,https://d4bq78o8d5tf5.cloudfront.net/ABC_2020.m3u8
+NBC LX Home,https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
+The Pet Collective,https://live-content.xumo.com/115/content/XM0JOD2XSN0R71/22472767/master.m3u8
+Top Gear,https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/720p-en-cc/index.m3u8
+CW FOREVER,https://d1sknsnbkyvie.cloudfront.net/playlist.m3u8
+CW Gold,https://d1d726ny1vain2.cloudfront.net/playlist.m3u8
+BUZZR,https://buzzrota-ono.amagi.tv/playlist720p.m3u8
+Entertainment Tonight 24/7,https://enterbcef94b.airspace-cdn.cbsivideo.com/master_1.m3u8
+CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+NHK World-Japan,https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+Arirang TV,https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/chunklist_b1256000_sleng.m3u8
+ABC News Australia,https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_7.m3u8
+BBC News,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+France 24 English,https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+Al Jazeera English,https://live-hls-apps-aje-fa.getaj.net/AJE/03.m3u8
+Sky News,https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/c38d369f-a87e-4b1a-aaa2-22434542ee4a/0.m3u8
+Euronews English,https://cdn-euronews.akamaized.net/live/eds/euronews-en/25031/euronews-en-avc1_360000=13-mp4a_143200_eng=2.m3u8
+InTravel,https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/1080p/index.m3u8
+Hell's Kitchen,https://itv-hellskitchen-rakuten.amagi.tv/480p-vtt/index.m3u8
+Tastemade (UK),https://tastemade-tdint-rakuten.amagi.tv/480p-cc/index.m3u8
+WildEarth,https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
+History Hit,https://lds-timeline-rakuten.amagi.tv/1080p-cc/index.m3u8
+NatureTime,https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
+BBC Earth,https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
+Graham Norton,https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist1080_p.m3u8
+Mystery TV,https://aenetworks-mysterytv-rakuten.amagi.tv/1080p-vtt/index.m3u8
