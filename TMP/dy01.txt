@@ -1514,197 +1514,365 @@ CCTV-1综合,http://8.138.7.223/so/tool/live/20261104220500_00002.m3u8
 苏州新闻,http://8.138.7.223/so/tool/live/20261103220518_00001.m3u8
 江苏卫视4K,http://8.138.7.223/so/tool/live/20261103204150_00001.m3u8
 其他,#genre#
-美亚电影,http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
-HBO Family,http://50.7.233.114:8278/Hbofamily/playlist.m3u8
-HBO HD,http://50.7.233.114:8278/Hbo/playlist.m3u8
-HBO Hits,http://50.7.233.114:8278/hbohits_twn/playlist.m3u8
-CCTV-2 財經,http://50.7.233.114:8278/cctv2/playlist.m3u8
-CCTV-4 中文國際 (備:1),http://50.7.233.114:8278/cctv4/playlist.m3u8
-CCTV-6 電影,http://50.7.233.114:8278/cctv6/playlist.m3u8
-CCTV-7 軍事農業,http://50.7.233.114:8278/cctv7/playlist.m3u8
-CCTV-9 紀錄,http://50.7.233.114:8278/cctv9hd/playlist.m3u8
-CCTV-11 戲曲,http://50.7.233.114:8278/cctv11/playlist.m3u8
-CCTV-14 少兒,http://50.7.233.114:8278/cctv14/playlist.m3u8
-浙江卫视,http://50.7.233.114:8278/zhejiang_twn/playlist.m3u8
-江苏卫视,http://50.7.233.114:8278/jiangsu_twn/playlist.m3u8
-CCTV-13 新聞與頻道,http://50.7.233.114:8278/cctv13/playlist.m3u8
-福建东南卫视,http://50.7.233.114:8278/fujian/playlist.m3u8
-广东南方卫视,http://50.7.233.114:8278/nanfang_twn/playlist.m3u8
-广东卫视,http://50.7.233.114:8278/guangdongweishi_twn/playlist.m3u8
-北京卫视,http://50.7.233.114:8278/beijing/playlist.m3u8
-珠江台,http://50.7.233.114:8278/zhujiang/playlist.m3u8
-四川卫视,http://50.7.233.114:8278/sichuan_twn/playlist.m3u8
-东方卫视,http://50.7.233.114:8278/dongfangweishi_twn/playlist.m3u8
-鳳凰資訊,http://50.7.233.114:8278/phoenixinfo_hd/playlist.m3u8
-CCTV-5 體育,http://50.7.233.114:8278/cctv5/playlist.m3u8
-TVBS HD,http://50.7.233.114:8278/tvbs/playlist.m3u8
-天映頻道Celestial Movies,http://50.7.233.114:8278/Celestialindo/playlist.m3u8
-中天娱乐 CTI Entertaiment,http://50.7.233.114:8278/ctient/playlist.m3u8
-中天综合 CTI Metro,http://50.7.233.114:8278/ctizhonghe/playlist.m3u8
-中天亚洲台,http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
-台视综合台,http://50.7.233.114:8278/ttvzhonghe/playlist.m3u8
-民视 HD,http://50.7.233.114:8278/ftvhd_taiwan/playlist.m3u8
-民视台湾台,http://50.7.233.114:8278/ftvtaiwan_twn/playlist.m3u8
-八大戏剧 GTV Drama,http://50.7.233.114:8278/badadrama/playlist.m3u8
-三立台湾 Sanli Taiwan,http://50.7.233.114:8278/sanlitaiwan/playlist.m3u8
-龙华戏剧 Lunghua Drama,http://50.7.233.114:8278/lunghuaxiju_twn/playlist.m3u8
-年代新闻,http://50.7.233.114:8278/niandainews_twn/playlist.m3u8
-纬来电影台,http://50.7.233.114:8278/videolandmovie/playlist.m3u8
-纬来体育台,http://50.7.233.114:8278/videolandsport/playlist.m3u8
-纬来综合台,http://50.7.233.114:8278/videolandzonghe/playlist.m3u8
-好消息 2,http://50.7.233.114:8278/good2_twn/playlist.m3u8
-亚洲美食,http://50.7.233.114:8278/afc_twn/playlist.m3u8
-亚洲旅游 TLC Asia,http://50.7.233.114:8278/tlc_twn/playlist.m3u8
-博斯运动 1,http://50.7.233.114:8278/bosisport1_twn/playlist.m3u8
-东森洋片 ETTV Western,http://50.7.233.114:8278/ettvwestern/playlist.m3u8
-博斯无限,http://50.7.233.114:8278/bosiunlimited_twn/playlist.m3u8
-靖天卡通台,http://50.7.233.114:8278/jingtiancartoon_twn/playlist.m3u8
-EYETV 戏剧,http://50.7.233.114:8278/eyetvxiju_twn/playlist.m3u8
-东森幼幼 Yoyo TV,http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
-爱尔达戏剧台,http://50.7.233.114:8278/eltadrama_twn/playlist.m3u8
-東森財經新聞 ETTV Business,http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
-中天新聞 CTI News,http://50.7.233.114:8278/ctinews/playlist.m3u8
-非凡新聞台,http://50.7.233.114:8278/feifannews_twn/playlist.m3u8
-Elta体育1台,http://50.7.233.114:8278/eltasport1_twn/playlist.m3u8
-Elta體育2台,http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
-博斯高球2 HD,http://50.7.233.114:8278/bosigolf2_twn/playlist.m3u8
-寰宇新聞台,http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
-中視新聞台,http://50.7.233.114:8278/zhongshinews_twn/playlist.m3u8
-DAZN 1,http://50.7.233.114:8278/dazn1_twn/playlist.m3u8
-动物星球,http://50.7.233.114:8278/animalplanet_twn/playlist.m3u8
-TV1,http://50.7.233.114:8278/TV1/playlist.m3u8
-TV2,http://50.7.233.114:8278/TV2/playlist.m3u8
-TV3,http://50.7.233.114:8278/TV3_mega/playlist.m3u8
-Al-Hijrah,http://50.7.233.114:8278/Alhijrah/playlist.m3u8
-Quran,http://50.7.233.114:8278/quran_mido/playlist.m3u8
-Bernama,http://50.7.233.114:8278/Bernama/playlist.m3u8
-Oasis,http://50.7.233.114:8278/Oasis/playlist.m3u8
-Boo,http://50.7.233.114:8278/Boo/playlist.m3u8
-Ria,http://50.7.233.114:8278/Ria-0/playlist.m3u8
-Ria-3,http://50.7.233.114:8278/Ria_backup/playlist.m3u8
-Rania,http://50.7.233.114:8278/Rania/playlist.m3u8
-WION,http://50.7.233.114:8278/Wion/playlist.m3u8
-Astro MTV,http://50.7.233.114:8278/AstroMTV/playlist.m3u8
-TLC,http://50.7.233.114:8278/Tlc/playlist.m3u8
-Foodnetwork Hd,http://50.7.233.114:8278/Foodnetwork/playlist.m3u8
-Axn HD,http://50.7.233.114:8278/Axn/playlist.m3u8
-Dreamworks,http://50.7.233.114:8278/Dreamworks/playlist.m3u8
-Cartoon Network,http://50.7.233.114:8278/Cn/playlist.m3u8
-Animal Planet (Eng),http://50.7.233.114:8278/AnimalPlanet/playlist.m3u8
-TvN,http://50.7.233.114:8278/TVN/playlist.m3u8
-KBS World,http://50.7.233.114:8278/KBS/playlist.m3u8
-Astrol Kplus,http://50.7.233.114:8278/Kplus/playlist.m3u8
-华丽台 HD (Wah Lai Toi),http://50.7.233.114:8278/Wlt/playlist.m3u8
-Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
-爱奇艺 iQiyi,http://50.7.233.114:8278/Qiyi/playlist.m3u8
-Dmax,http://50.7.233.114:8278/Dmax/playlist.m3u8
-Astro Badminton 2,http://50.7.233.114:8278/go_badminton2/playlist.m3u8
-TVB Asia,http://50.7.233.114:8278/Tvbasia/playlist.m3u8
-TVB Classic,http://50.7.233.114:8278/Tvbclassic/playlist.m3u8
-Celestial Classic,http://50.7.233.114:8278/Celestial2/playlist.m3u8
-Celestial Movies HD,http://50.7.233.114:8278/Celestial/playlist.m3u8
-Rock Actions,http://50.7.233.114:8278/Rockaction/playlist.m3u8
-Bollyone,http://50.7.233.114:8278/Bollyone/playlist.m3u8
-Thangathirai,http://50.7.233.114:8278/Thangathirai/playlist.m3u8
-Arena,http://50.7.233.114:8278/Arena/playlist.m3u8
-Arena Bola 1,http://50.7.233.114:8278/Bolaarena1/playlist.m3u8
-Astro LOL,http://50.7.233.114:8278/Astro_lol/playlist.m3u8
-Al_Jazeera,http://50.7.233.114:8278/Aljazeera/playlist.m3u8
-BBC World News,http://50.7.233.114:8278/Bbcnews/playlist.m3u8
-CNBC,http://50.7.233.114:8278/Cnbc/playlist.m3u8
-RTM Sports HD,http://50.7.233.114:8278/Rtmsport/playlist.m3u8
-France 24,http://50.7.233.114:8278/France24/playlist.m3u8
-Skynews,http://50.7.233.114:8278/Skynews/playlist.m3u8
-Mango TV,http://50.7.233.114:8278/Mangotv/playlist.m3u8
-RCTI,http://50.7.233.114:8278/Rcti/playlist.m3u8
-Kompass TV,http://50.7.233.114:8278/Kompass/playlist.m3u8
-AnTV,http://50.7.233.114:8278/vtn_antv/playlist.m3u8
-MNC TV,http://50.7.233.114:8278/Mnctv/playlist.m3u8
-Trans 7,http://50.7.233.114:8278/Trans7_eko/playlist.m3u8
-Transtv,http://50.7.233.114:8278/Transtv/playlist.m3u8
-JTV,http://50.7.233.114:8278/JTV_eko/playlist.m3u8
-TVMU,http://50.7.233.114:8278/TVMU_eko/playlist.m3u8
-GTV,http://50.7.233.114:8278/Gtv/playlist.m3u8
-iNews TV,http://50.7.233.114:8278/Inewstv/playlist.m3u8
-Net TV,http://50.7.233.114:8278/NetTV/playlist.m3u8
-Animax,http://50.7.233.114:8278/Animax/playlist.m3u8
-Tawaf TV,http://50.7.233.114:8278/TawafTV/playlist.m3u8
-Muslim TV,http://50.7.233.114:8278/MuslimTV/playlist.m3u8
-Music TV,http://50.7.233.114:8278/MusicTV/playlist.m3u8
-Warner TV,http://50.7.233.114:8278/WarnerTV/playlist.m3u8
-SCM,http://50.7.233.114:8278/Weishimovie/playlist.m3u8
-Thrill,http://50.7.233.114:8278/Thrill/playlist.m3u8
-Hits Movie,http://50.7.233.114:8278/Hitsmovie/playlist.m3u8
-Sun TV HD,http://50.7.233.114:8278/Suntv/playlist.m3u8
-Sun Music,http://50.7.233.114:8278/Sunmusic/playlist.m3u8
-Astro Sunlife,http://50.7.233.114:8278/Sunlife/playlist.m3u8
-Astro Vaanavil,http://50.7.233.114:8278/Vaanavil/playlist.m3u8
-Zee Business,http://50.7.233.114:8278/Zeebusiness/playlist.m3u8
-Adithya,http://50.7.233.114:8278/Adithya/playlist.m3u8
-Zee Action,http://50.7.233.114:8278/Zeeaction/playlist.m3u8
-Zee Cinema HD,http://50.7.233.114:8278/Zeecinemahd/playlist.m3u8
-Starplus HD,http://50.7.233.114:8278/Starplushd/playlist.m3u8
-Picture HD,http://50.7.233.114:8278/Npicture/playlist.m3u8
-Natgeo Wild Tamil,http://50.7.233.114:8278/natgeowildtamil_raj/playlist.m3u8
-Discovery Kids Tamil,http://50.7.233.114:8278/discoverykidtamil_raj/playlist.m3u8
-Sony Yay Tamil,http://50.7.233.114:8278/sonyyaytam_raj/playlist.m3u8
-Starmaa HD,http://50.7.233.114:8278/starmaa_raj/playlist.m3u8
-体育,#genre#
-Astro PL 2,http://50.7.233.114:8278/go_assp2/playlist.m3u8
-Supersports 2,http://50.7.233.114:8278/Assp2/playlist.m3u8
-Astro Football,http://50.7.233.114:8278/Assp4/playlist.m3u8
-Astro Cricket,http://50.7.233.114:8278/Acricket/playlist.m3u8
-Astro Golf,http://50.7.233.114:8278/Agolf/playlist.m3u8
-SPOTV 1 HD,http://50.7.233.114:8278/go_spotv/playlist.m3u8
-Astro Beinsports 1,http://50.7.233.114:8278/Astrobein1/playlist.m3u8
-Astro Beinsports 3,http://50.7.233.114:8278/Astrobein3/playlist.m3u8
-Astro Badminton 1,http://50.7.233.114:8278/Pak_badminton1/playlist.m3u8
-TNT Sports 2,http://50.7.233.114:8278/tntsport2/playlist.m3u8
-TNT Sports 4,http://50.7.233.114:8278/tntsport4/playlist.m3u8
-Rugby Pass TV,http://50.7.233.114:8278/Rugbypasstv/playlist.m3u8
-Skysports Cricket,http://50.7.233.114:8278/tiankongcricket/playlist.m3u8
-Skysports F1,http://50.7.233.114:8278/tiankongf1/playlist.m3u8
-Skysports Main Event,http://50.7.233.114:8278/tiankongmain/playlist.m3u8
-Skysports Racing,http://50.7.233.114:8278/tiankongracing/playlist.m3u8
-Skysports Football,http://50.7.233.114:8278/tiankongfootball/playlist.m3u8
-Skysports Arena,http://50.7.233.114:8278/tiankongarena/playlist.m3u8
-Channel 5 Thailand,http://50.7.233.114:8278/ch5_pat/playlist.m3u8
-PPTV Thailand1,http://50.7.233.114:8278/pptv_pat/playlist.m3u8
-Amarin,http://50.7.233.114:8278/amarin_pat/playlist.m3u8
-GmmOne,http://50.7.233.114:8278/gmmone_pat/playlist.m3u8
-Thairath,http://50.7.233.114:8278/thairath_pat/playlist.m3u8
-Workpoint,http://50.7.233.114:8278/workpoint_pat/playlist.m3u8
-Nation,http://50.7.233.114:8278/nation_pat/playlist.m3u8
-Nbt,http://50.7.233.114:8278/nbt_pat/playlist.m3u8
-TPTV,http://50.7.233.114:8278/tptv_pat/playlist.m3u8
-True 4U,http://50.7.233.114:8278/true4u_pat/playlist.m3u8
-Arirang HD,http://50.7.233.114:8278/arirang_twn/playlist.m3u8
-翡翠台,http://50.7.233.114:8278/Jade_xue/playlist.m3u8
-iNews 互動新聞台,http://50.7.233.114:8278/inews_twn/playlist.m3u8
-J 2,http://50.7.233.114:8278/j2_twn/playlist.m3u8
-珍珠台,http://50.7.233.114:8278/pearl_twn/playlist.m3u8
-凤凰香港,http://50.7.233.114:8278/hkphoenix_twn/playlist.m3u8
-RHK 31,http://50.7.233.114:8278/rhk31_twn/playlist.m3u8
-VIUTV1,http://50.7.233.114:8278/viu1_twn/playlist.m3u8
-Viu6,http://50.7.233.114:8278/viusix_twn/playlist.m3u8
-VTV 3,http://50.7.233.114:8278/vtn_vtv3/playlist.m3u8
-VTV 6,http://50.7.233.114:8278/vtn_vtv6/playlist.m3u8
-TBKTV,http://50.7.233.114:8278/vtn_tbktv/playlist.m3u8
-CTV HD,http://50.7.233.114:8278/vtn_ctvhd/playlist.m3u8
-CI,http://50.7.233.114:8278/ci_twn/playlist.m3u8
-Asia Travel,http://50.7.233.114:8278/asiatravel_twn/playlist.m3u8
-NatGeo HD,http://50.7.233.114:8278/Natgeo/playlist.m3u8
-Fashion TV,http://50.7.233.114:8278/fashiontv_twn/playlist.m3u8
-BBC Earth HD,http://50.7.233.114:8278/bbcearth_twn/playlist.m3u8
-CBSN HD,http://50.7.233.114:8278/cbsn_glo/playlist.m3u8
-Fox News,http://50.7.233.114:8278/foxnews_twn/playlist.m3u8
-Al-Jazeera,http://50.7.233.114:8278/aljazeera_twn/playlist.m3u8
-Bloomberg News,http://50.7.233.114:8278/bloomberg_twn/playlist.m3u8
-Channel 5,http://50.7.233.114:8278/Channel5HD/playlist.m3u8
-Channel 8,http://50.7.233.114:8278/Mewatch_ch8/playlist.m3u8
-Suria,http://50.7.233.114:8278/Mewatch_Suria/playlist.m3u8
-Vasantham,http://50.7.233.114:8278/Vasantham/playlist.m3u8
-CNA,http://50.7.233.114:8278/Mewatch_cna/playlist.m3u8
-Kids TV,http://50.7.233.114:8278/KidsTV/playlist.m3u8
-Momo TV,http://50.7.233.114:8278/momo1_twn/playlist.m3u8
-MiaoMi,http://50.7.233.114:8278/MiaoMi/playlist.m3u8
+CCTV1,http://112.193.177.205:46201/cctv1.m3u8
+CCTV8K,http://112.193.177.205:46201/cctv8k.m3u8
+香港卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hkstv-live.m3u8
+西湖明珠,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hangzhou-pearl.m3u8
+FRANCE24ENGLISH,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/asian-live-france24-en
+FRANCE24FRANÇAIS,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/asian-live-france24-fr
+FRANCE24ESPAÑOL,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/overseas-france-24-espanol
+桐乡凤凰湖,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3346-1043.m3u8
+郫都综合广播亚洲音乐965,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/radio-rb-cn-f3fefedb88cd7220
+四川卫视,http://112.193.177.205:46201/scws.m3u8
+河北卫视,http://112.193.177.205:46201/hebws.m3u8
+四川卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/sichuan-1016553.m3u8
+康巴卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/sichuan-1016561.m3u8
+海峡卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/fjtv-province-665248523855695872.m3u8
+江苏卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jstv-670.m3u8
+青海卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/qinghai-qhws.m3u8
+安多卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/qinghai-amdo.m3u8
+澳门莲花卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/lotustv-live.m3u8
+甘肃卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gansu-1.m3u8
+广东卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-43.m3u8
+大湾区卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-51.m3u8
+大湾区卫视（海外版）,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-46.m3u8
+深圳卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/sztv-7867.m3u8
+贵州卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gzstv-satellite.m3u8
+延边卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jlntv-yanbian.m3u8
+河北卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/hebtv-10524916.m3u8
+湖北卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hbtv-431.m3u8
+黑龙江卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/heilongjiang-hljws_own.m3u8
+海南卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hnntv-13
+三沙卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hnntv-5
+河南卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hntv-145
+浙江卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/cztv-101.m3u8
+山西卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-satellite.m3u8
+陕西卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shaanxi-satellite.m3u8
+农林卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shaanxi-nonglin.m3u8
+天津卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/tianjin-satellite.m3u8
+新疆卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/xjtv-1.m3u8
+西藏卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/xizang-satellite.m3u8
+西藏藏语卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/xizang-tibetan.m3u8
+云南卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/yunnan-satellite.m3u8
+东方卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/kankanews-1.m3u8
+北京卫视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/beijing-tv-sn.m3u8
+四川经济,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/sichuan-1016554.m3u8
+四川影视文艺,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/sichuan-1016557.m3u8
+四川乡村,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/sichuan-1016560.m3u8
+绵阳新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/sichuan-cities-mytv1.m3u8
+泸州新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/sichuan-cities-lztv1.m3u8
+泸州科教生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/sichuan-cities-lztv3.m3u8
+甘孜综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/sichuan-cities-gztv1.m3u8
+阿坝新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/sichuan-cities-abtv1.m3u8
+阿坝藏语综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/sichuan-cities-abtv2.m3u8
+广元新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/sichuan-cities-gytv1.m3u8
+宜宾新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/sichuan-cities-ybtv1.m3u8
+宜宾科教文旅,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/sichuan-cities-ybtv2.m3u8
+凉山新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/sichuan-cities-lstv1.m3u8
+凉山彝语综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/sichuan-cities-lstv2.m3u8
+雅安新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/sichuan-cities-yatv1.m3u8
+德阳新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/sichuan-cities-dytv1.m3u8
+攀枝花新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/sichuan-cities-pzhtv1.m3u8
+福建新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/fjtv-province-665248914378952704.m3u8
+福建少儿,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/fjtv-province-665248553475870720.m3u8
+泉州新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/quanzhou-news-tv.m3u8
+泉州闽南语,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/quanzhou-minnan-tv.m3u8
+莆田新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/putian-news.m3u8
+莆田文旅生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/putian-culture.m3u8
+仙游电视台,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/putian-xianyou.m3u8
+福清综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-699-1945.m3u8
+闽侯综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2068-2656.m3u8
+尤溪综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-765-2055.m3u8
+泉港一套,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2333-3708.m3u8
+永春综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1792-2311.m3u8
+漳浦综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2803-3350.m3u8
+霞浦新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3952-4744.m3u8
+漳州新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-175-1116.m3u8
+德化电视台,https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
+江苏城市,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jstv-669.m3u8
+江苏影视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jstv-664.m3u8
+江苏教育,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jstv-666.m3u8
+江苏体育休闲,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jstv-665.m3u8
+优漫卡通,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jstv-667.m3u8
+江苏国际,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jstv-671.m3u8
+无锡新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/wuxi-news.m3u8
+无锡娱乐,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/wuxi-ent.m3u8
+无锡都市资讯,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/wuxi-city.m3u8
+无锡生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/wuxi-life.m3u8
+无锡经济,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/wuxi-economy.m3u8
+盐城电视一套,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/yancheng-1.m3u8
+盐城电视二套,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/yancheng-2.m3u8
+南京新闻综合,https://nklive1.nbs.cn/hls/0070b6da-9498-4a82-b76d-814dc663c686/index.m3u8
+南京教育科技,https://nklive.nbs.cn/hls/18f88094-0532-427e-8933-e29a481942a0/index.m3u8
+南京十八·生活,https://nklive2.nbs.cn/hls/5ebd57e4-805b-4afa-a3db-17869e66fd13/index.m3u8
+南京文旅纪录,https://nklive.nbs.cn/hls/cf27b244-95c1-4335-b78c-e9aac337f18d/index.m3u8
+淮安综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2778-1610.m3u8
+新沂综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3177-1812.m3u8
+淮安公共,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3886-1610.m3u8
+青海经济生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/qinghai-qhsh.m3u8
+青海都市,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/qinghai-qhds.m3u8
+安徽经济生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/anhui-jjshtv.m3u8
+安徽影视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/anhui-ystv.m3u8
+安徽公共,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/anhui-ggtv.m3u8
+安徽农业科教,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/anhui-nykjtv.m3u8
+安徽综艺体育,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/anhui-zytytv.m3u8
+安徽国际,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/anhui-gjtv.m3u8
+宁国新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1588-2465.m3u8
+桐城综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3350-4104.m3u8
+阜阳新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2851-2577.m3u8
+阜阳生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2853-2577.m3u8
+蚌埠新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2201-2593.m3u8
+阜南新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3216-1469.m3u8
+大连新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/dalian-7.m3u8
+大连生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/dalian-8.m3u8
+大连文体,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/dalian-9.m3u8
+辽宁影视剧,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
+辽宁生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
+家庭理财,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
+金普新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1066-1332.m3u8
+CQTV新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/chongqing-6.m3u8
+甘肃文化影视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gansu-2.m3u8
+甘肃移动电视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gansu-3.m3u8
+甘肃少儿,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gansu-4.m3u8
+甘肃科教,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gansu-5.m3u8
+甘肃公共应急,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gansu-6.m3u8
+广东珠江,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-44.m3u8
+广东新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-45.m3u8
+广东体育,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-47.m3u8
+广东影视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-53.m3u8
+广东4K,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-16.m3u8
+广东少儿,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-54.m3u8
+嘉佳卡通,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-66.m3u8
+岭南戏曲,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-15.m3u8
+广东移动,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-74.m3u8
+广东台经典剧,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-100.m3u8
+广东纪录片,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-94.m3u8
+广东健康,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-99.m3u8
+GRTN生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gdtv-102.m3u8
+广州综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/gztv-3001
+广州新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/gztv-3002
+广州南国都市4K,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/gztv-3003
+深圳少儿,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/sztv-7881.m3u8
+梅州客家生活,https://livepull.hellohakka.cn/live/ch_kejiashenghuo.m3u8
+信宜综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-643-1629.m3u8
+开平综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1434-1132.m3u8
+贵州公共,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gzstv-public.m3u8
+贵州影视文艺,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gzstv-film-arts.m3u8
+贵州大众生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gzstv-life.m3u8
+贵州生态乡村,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gzstv-eco-rural.m3u8
+贵州科教健康,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gzstv-science-health.m3u8
+贵州经济,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gzstv-economy.m3u8
+贵州移动电视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gzstv-mobile.m3u8
+印江电视台,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3043-4088.m3u8
+贵阳新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-4007-4814.m3u8
+广西都市,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gxtv-ds.m3u8
+广西影视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gxtv-ys.m3u8
+广西新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gxtv-xw.m3u8
+广西移动,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/gxtv-yd.m3u8
+柳州新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1902-3370.m3u8
+柳州科教,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1808-3370.m3u8
+玉林新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3289-4042.m3u8
+长春综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jlntv-changchun.m3u8
+吉林新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jlntv-jilin-city.m3u8
+四平新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jlntv-siping.m3u8
+辽源新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jlntv-liaoyuan.m3u8
+通化新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jlntv-tonghua.m3u8
+白山新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jlntv-baishan.m3u8
+白城新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jlntv-baicheng.m3u8
+松原新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jlntv-songyuan.m3u8
+江西都市,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jxntv-city.m3u8
+江西经济生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jxntv-economy-life.m3u8
+江西公共农业,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jxntv-public-agriculture.m3u8
+江西少儿,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jxntv-kids.m3u8
+江西新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jxntv-news.m3u8
+江西移动电视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jxntv-mobile.m3u8
+江西陶瓷,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/jxntv-ceramics.m3u8
+鹰潭新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2574-3313.m3u8
+河北经济生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/hebtv-10516507.m3u8
+河北都市,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/hebtv-10516509.m3u8
+河北文旅体育,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/hebtv-10516510.m3u8
+河北少儿科教,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/hebtv-10516511.m3u8
+河北三农,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/hebtv-10516508.m3u8
+武强综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3654-1425.m3u8
+饶阳综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3817-2562.m3u8
+湖北经视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hbtv-432.m3u8
+湖北综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hbtv-433.m3u8
+湖北影视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hbtv-435.m3u8
+湖北教育,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hbtv-437.m3u8
+湖北垄上,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hbtv-438.m3u8
+襄阳综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3061-1500.m3u8
+襄阳经济生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2675-1500.m3u8
+随州综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-304-1487.m3u8
+随州农村,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-305-1487.m3u8
+蔡甸新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1982-3165.m3u8
+新洲综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2904-3951.m3u8
+黄石新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3031-3065.m3u8
+恩施文旅,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1811-3179.m3u8
+巴东综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3522-3179.m3u8
+咸丰综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3567-3179.m3u8
+孝感新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-64-1114.m3u8
+孝感生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3683-1114.m3u8
+监利综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2199-2013.m3u8
+恩施综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3724-3179.m3u8
+阳新综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3831-1887.m3u8
+房县综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3947-4736.m3u8
+郧阳电视台,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3820-3659.m3u8
+黑龙江都市,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/heilongjiang-dushi_hd.m3u8
+黑龙江新闻法治,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/heilongjiang-hljxw_hd.m3u8
+黑龙江文体,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/heilongjiang-hljwy_hd.m3u8
+黑龙江少儿,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/heilongjiang-hljse_hd.m3u8
+黑龙江影视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/heilongjiang-hljys_hd.m3u8
+黑龙江农业科教,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/heilongjiang-hljgg_hd.m3u8
+大庆新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2281-1463.m3u8
+大庆教育,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2283-1463.m3u8
+海南自贸,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hnntv-1
+海南新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hnntv-3
+海南社会与法,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hnntv-4
+海南文旅,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hnntv-6
+海南少儿,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hnntv-7
+儋州电视台,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1330-1669.m3u8
+河南新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hntv-149
+河南都市,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hntv-141
+河南民生,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hntv-146
+河南法治,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hntv-147
+河南公共,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hntv-151
+河南乡村,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hntv-152
+河南电视剧,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hntv-148
+梨园频道,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hntv-154
+文物宝库,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hntv-155
+武术世界,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hntv-156
+国学频道,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/hntv-194
+濮阳新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3662-3616.m3u8
+濮阳公共,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3017-3616.m3u8
+鹤壁新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-340-1465.m3u8
+新乡新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3706-4436.m3u8
+新乡公共,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3708-4436.m3u8
+钱江都市,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/cztv-102.m3u8
+浙江经济生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/cztv-103.m3u8
+浙江教科影视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/cztv-104.m3u8
+浙江民生休闲,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/cztv-106.m3u8
+浙江新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/cztv-107.m3u8
+浙江少儿,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/cztv-108.m3u8
+浙江国际,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/cztv-110.m3u8
+之江纪录,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/cztv-112.m3u8
+杭州综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hangzhou-general.m3u8
+杭州生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hangzhou-life.m3u8
+杭州影视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hangzhou-film.m3u8
+杭州青少体育,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/hangzhou-youth.m3u8
+宁波新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/ningbo-news.m3u8
+宁波经济生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/ningbo-economy.m3u8
+宁波都市文体,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/ningbo-city.m3u8
+宁波影视剧,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/ningbo-drama.m3u8
+天台和合频道,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/taizhou-tiantai-hehe.m3u8
+绍兴新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shaoxing-news.m3u8
+绍兴公共,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shaoxing-public.m3u8
+绍兴文化影视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shaoxing-culture.m3u8
+富阳新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1181-1482.m3u8
+临平新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2513-3767.m3u8
+建德综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-187-1176.m3u8
+乐清新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-171-1356.m3u8
+仙居新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1603-2515.m3u8
+新昌新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1361-2840.m3u8
+新昌生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1362-2840.m3u8
+奉化新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3152-3512.m3u8
+安吉新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1499-1253.m3u8
+金华新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3711-4099.m3u8
+义乌新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1796-3071.m3u8
+义乌商贸,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2133-3071.m3u8
+兰溪新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1185-1324.m3u8
+临安电视台,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2747-3568.m3u8
+桐庐综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3566-1163.m3u8
+慈溪新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3697-1346.m3u8
+永康新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-4051-1358.m3u8
+永康华溪,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-4050-1358.m3u8
+齐鲁频道,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/iqilu-qlpd
+山东新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/iqilu-ggpd
+山东体育休闲,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/iqilu-typd
+山东生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/iqilu-shpd
+山东综艺,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/iqilu-zypd
+山东农科,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/iqilu-nkpd
+山东文旅,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/iqilu-yspd
+淄博新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2308-3185.m3u8
+菏泽一套,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3492-4042.m3u8
+菏泽二套,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3493-4042.m3u8
+内蒙古新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/nmtv-news-general.m3u8
+内蒙古经济生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/nmtv-economy-life.m3u8
+内蒙古文体娱乐,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/nmtv-culture-sports.m3u8
+内蒙古农牧,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/nmtv-agriculture.m3u8
+包头,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/nmtv-baotou.m3u8
+赤峰,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/nmtv-chifeng.m3u8
+呼伦贝尔,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/nmtv-hulunbuir.m3u8
+通辽,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/nmtv-tongliao.m3u8
+锡林郭勒,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/nmtv-xilingol.m3u8
+乌兰察布,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/nmtv-ulanqab.m3u8
+鄂尔多斯,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/nmtv-ordos.m3u8
+黄河电视台,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-huanghe.m3u8
+山西经济与科技,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-economy-tech.m3u8
+山西影视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-film.m3u8
+山西社会与法治,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-society-law.m3u8
+山西文体生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-culture-sports-life.m3u8
+太原1,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-taiyuan-1.m3u8
+朔州1,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-shuozhou-1.m3u8
+忻州综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-xinzhou-general.m3u8
+阳泉新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-yangquan-news.m3u8
+吕梁1,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-lvliang-1.m3u8
+晋中综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-jinzhong-general.m3u8
+长治1,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-changzhi-1.m3u8
+晋城新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-jincheng-news.m3u8
+临汾1,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-linfen-1.m3u8
+运城1,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shanxi-yuncheng-1.m3u8
+侯马电视台,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2125-2556.m3u8
+曲沃新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1203-2653.m3u8
+交城电视台,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3406-1779.m3u8
+潞州融媒,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3407-1723.m3u8
+芮城综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2511-3580.m3u8
+陕西新闻资讯频道,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shaanxi-news.m3u8
+陕西都市青春频道,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shaanxi-urban-youth.m3u8
+陕西银龄频道,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shaanxi-silver-age.m3u8
+陕西秦腔频道,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shaanxi-qinqiang.m3u8
+陕西体育休闲频道,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shaanxi-sports-leisure.m3u8
+陕西移动电视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/shaanxi-mobile.m3u8
+维吾尔语新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/xjtv-2.m3u8
+维吾尔语影视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/xjtv-5.m3u8
+新疆体育健康,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/xjtv-7.m3u8
+新疆少儿,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/xjtv-8.m3u8
+阿克苏汉语综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2229-3643.m3u8
+阿克苏维语综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2233-3643.m3u8
+阿克苏党员教育,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2234-3643.m3u8
+布尔津哈萨克语,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3377-4239.m3u8
+布尔津汉语,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3366-4239.m3u8
+西藏影视文化,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/xizang-film-culture.m3u8
+云南都市,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/yunnan-urban.m3u8
+云南康旅,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/yunnan-travel.m3u8
+澜湄国际,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/yunnan-lancang.m3u8
+魔都眼,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/kankanews-11.m3u8
+新纪实,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/kankanews-12.m3u8
+五星体育,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/kankanews-10.m3u8
+湖南娱乐,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/mgtv-344.m3u8
+湖南电影,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/mgtv-221.m3u8
+湖南都市,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/mgtv-346.m3u8
+湖南电视剧,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/mgtv-484.m3u8
+金鹰纪实,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/mgtv-316.m3u8
+湖南爱晚,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/mgtv-261.m3u8
+湖南国际,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/mgtv-229.m3u8
+快乐垂钓,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/mgtv-218.m3u8
+长沙新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/mgtv-269.m3u8
+长沙政法,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/mgtv-254.m3u8
+岳阳新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1699-2193.m3u8
+岳阳文旅都市,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1701-2193.m3u8
+株洲新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2053-1366.m3u8
+宜章新闻综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3088-4100.m3u8
+道县综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-1343-2502.m3u8
+株洲公共,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-2134-1366.m3u8
+长沙文旅,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3830-1648.m3u8
+湘西综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3991-4802.m3u8
+湘西文化旅游,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3990-4802.m3u8
+长沙移动电视,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-356-1648.m3u8
+ZZ1TAI姿态·未开播,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/huya-333003.m3u8
+BRTV文艺,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/beijing-tv-wy.m3u8
+BRTV纪实科教,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/beijing-tv-kj.m3u8
+BRTV财经,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/beijing-tv-cj.m3u8
+BRTVI生活,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/beijing-tv-sh.m3u8
+BRTV新闻,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/beijing-tv-xw.m3u8
+卡酷少儿,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/proxy/beijing-tv-se.m3u8
+昌平综合,http://iptv.116.ltd/u/ND5d1iZYkuMa0HXkTCKe_Qev/relay/gdy-3341-3698.m3u8
