@@ -178,7 +178,7 @@ class IPTVMerger:
         return [f"{n},{u}" for n, u in parsed]
 
     # ---------- 5. 主流程 ----------
-    def merge_and_save(self, output_file="TMP/new.txt"):
+    def merge_and_save(self, output_file="TMP/getnew.txt"):
         print("=" * 80)
         print("步骤1: 获取 TXT 文件列表")
         print("=" * 80)
@@ -240,7 +240,7 @@ def main():
         branch="main",
         exclude_keywords=["SD", "sd"],
     )
-    merger.merge_and_save(output_file="TMP/new.txt")
+    merger.merge_and_save(output_file="TMP/getnew.txt")
 
 
 if __name__ == "__main__":
