@@ -160,7 +160,7 @@ if __name__ == "__main__":
         ("https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/Global.m3u","测试"),
     ]
 
-    output_file_path = "TMP/m3utotext.txt"
+    output_file_path = "TMP/m3utotxt.txt"
 
     # 组过滤：源内 group-title 命中这些词的整组丢弃
     GROUP_FILTER_KEYWORDS = ["节点", "免費", "四季", "TG", "梯", "内网", "赛事", "移动", "直播","日本","收藏"]
