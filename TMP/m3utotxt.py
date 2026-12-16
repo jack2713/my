@@ -155,6 +155,9 @@ if __name__ == "__main__":
         ("https://raw.githubusercontent.com/patshin/cn-world-iptv/refs/heads/main/docs/live.m3u","杂乱"),
         ("https://raw.githubusercontent.com/jamsluuuuu/iptv/refs/heads/main/china-hk-mo-tw-live.m3u","CHT"),
         ("https://raw.githubusercontent.com/patshin/cn-world-iptv/main/docs/live.m3u","CWI"),
+        ("https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u","测试"),
+        "https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/GNTV.m3u","测试"),
+        "https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/Global.m3u","测试"),
     ]
 
     output_file_path = "TMP/TMP.txt"
