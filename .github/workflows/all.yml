@@ -4,7 +4,7 @@ name: update all iptv
 on:
   schedule:
     # 每 3 小时运行一次
-    - cron: '17 */3 * * *'
+    - cron: '17 */2 * * *'
   workflow_dispatch: # 允许手动触发
 
 permissions:
