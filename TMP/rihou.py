@@ -24,6 +24,9 @@ import requests
 
 GENRE = "#genre#"
 
+# 输出文件固定保存在脚本所在的 TMP 文件夹下
+OUTPUT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "rihou.txt")
+
 # 全局排除关键词定义（用于分类排除）
 EXCLUDE_KEYWORDS = [
     "轮播", "测试", "赛事", "内网", "限", "歌曲", "移动",
@@ -347,6 +350,10 @@ class TVSourceProcessor:
             while content and content[-1] == "":
                 content.pop()
 
+            out_dir = os.path.dirname(filename)
+            if out_dir:
+                os.makedirs(out_dir, exist_ok=True)
+
             with open(filename, "w", encoding="utf-8") as f:
                 f.write("\n".join(content) + "\n")
 
@@ -400,7 +407,7 @@ class TVSourceProcessor:
         print(f"去重范围：{'跨段全局' if self.cross_genre_dedup else '每段独立'}")
         print("=" * 50)
 
-        return self.save_to_file(processed, "rihou.txt")
+        return self.save_to_file(processed, OUTPUT_FILE)
 
 
 def main() -> None:
@@ -413,8 +420,8 @@ def main() -> None:
         cross_genre_dedup=True,  # 同一地址在所有段中只出现一次
     )
 
-    if processor.process() and os.path.exists("rihou.txt"):
-        print(f"文件位置: {os.path.abspath('rihou.txt')}")
+    if processor.process() and os.path.exists(OUTPUT_FILE):
+        print(f"文件位置: {os.path.abspath(OUTPUT_FILE)}")
         sys.exit(0)
 
     print("处理失败")
