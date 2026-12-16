@@ -6,6 +6,7 @@ JSON URL解析器 - 从配置的URL获取JSON，提取1080p质量的条目并保
 
 import json
 import os
+import sys
 from pathlib import Path
 from urllib.request import urlopen, Request
 from urllib.error import URLError, HTTPError
@@ -23,17 +24,20 @@ URLS = [
 # ================================================
 
 # 默认配置
-DEFAULT_OUTPUT = "TMP/jsontxt.txt"
+# 脚本位于 TMP/ 下时，仓库根目录为脚本所在目录的上一级，避免受当前工作目录影响
+BASE_DIR = Path(__file__).resolve().parent.parent
+DEFAULT_OUTPUT = str(BASE_DIR / "TMP" / "jsontxt.txt")
 DEFAULT_QUALITY = "1080p"
 
 
-def fetch_json_from_url(url, timeout=30):
+def fetch_json_from_url(url, timeout=60, retries=3):
     """
     从URL获取JSON数据
     
     Args:
         url: JSON数据的URL地址
         timeout: 请求超时时间（秒）
+        retries: 失败后的重试次数
     
     Returns:
         解析后的JSON数据（列表）
@@ -42,22 +46,24 @@ def fetch_json_from_url(url, timeout=30):
     
     request = Request(url, headers={'User-Agent': 'Mozilla/5.0'})
     
-    try:
-        with urlopen(request, timeout=timeout) as response:
-            data = json.loads(response.read().decode('utf-8'))
-            return data if isinstance(data, list) else [data]
-    except HTTPError as e:
-        print(f"    HTTP错误 {e.code}: {e.reason}")
-        return []
-    except URLError as e:
-        print(f"    URL错误: {e.reason}")
-        return []
-    except json.JSONDecodeError as e:
-        print(f"    JSON解析错误: {e}")
-        return []
-    except Exception as e:
-        print(f"    未知错误: {e}")
-        return []
+    for attempt in range(1, retries + 1):
+        try:
+            with urlopen(request, timeout=timeout) as response:
+                data = json.loads(response.read().decode('utf-8'))
+                return data if isinstance(data, list) else [data]
+        except HTTPError as e:
+            print(f"    HTTP错误 {e.code}: {e.reason}")
+        except URLError as e:
+            print(f"    URL错误: {e.reason}")
+        except json.JSONDecodeError as e:
+            print(f"    JSON解析错误: {e}")
+        except Exception as e:
+            print(f"    未知错误: {e}")
+        if attempt < retries:
+            wait = 3 * attempt
+            print(f"    第 {attempt}/{retries} 次获取失败，{wait} 秒后重试...")
+            time.sleep(wait)
+    return []
 
 
 def parse_json_to_txt(urls, output_path, quality_filter='1080p'):
@@ -88,21 +94,31 @@ def parse_json_to_txt(urls, output_path, quality_filter='1080p'):
         time.sleep(0.3)  # 避免请求过快
     
     print(f"\n总共获取 {len(all_items)} 条数据，开始过滤 {quality_filter}...")
-    
-    # 过滤并写入txt文件
+
+    if not all_items:
+        raise RuntimeError("所有数据源均未获取到数据，保留原有输出文件不变")
+
+    # 先过滤到内存，确认有结果后再写入，避免网络失败时把旧文件覆盖成空文件
+    lines = ["未整理,#genre#\n"]
     count = 0
-    with open(output_path, 'w', encoding='utf-8') as f:
-        f.write("未整理,#genre#\n")
-        for item in all_items:
-            title = item.get('title', '')
-            url = item.get('url', '')
-            quality = item.get('quality', '')
-            
-            # 只保留指定质量的内容
-            if quality == quality_filter and title and url:
-                f.write(f"{title},{url}\n")
-                count += 1
-    
+    for item in all_items:
+        title = item.get('title', '')
+        url = item.get('url', '')
+        quality = item.get('quality', '')
+        if quality == quality_filter and title and url:
+            lines.append(f"{title},{url}\n")
+            count += 1
+
+    if count == 0:
+        print(f"没有符合质量 {quality_filter} 的条目，保留原有输出文件不变")
+        return 0, len(all_items)
+
+    # 原子写入：先写临时文件再替换，避免中途失败留下不完整文件
+    tmp_path = Path(str(output_path) + ".tmp")
+    with open(tmp_path, 'w', encoding='utf-8') as f:
+        f.writelines(lines)
+    os.replace(tmp_path, output_path)
+
     return count, len(all_items)
 
 
@@ -142,5 +158,6 @@ def main():
         print(f"\n错误：{e}")
         import traceback
         traceback.print_exc()
+        sys.exit(1)
 if __name__ == '__main__':
     main()
