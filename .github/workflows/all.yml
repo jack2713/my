@@ -1,0 +1,235 @@
+name: update all iptv
+
+# 触发条件
+on:
+  schedule:
+    # 每 3 小时运行一次
+    - cron: '17 */3 * * *'
+  workflow_dispatch: # 允许手动触发
+
+permissions:
+  contents: write
+
+jobs:
+  fetch_streams:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+    # 1. 检出项目仓库
+    - name: Checkout repository
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+
+    # 2. 设置 Python 环境
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.10'
+
+    # 3. 安装依赖
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install pandas requests beautifulsoup4
+        if [ -f "requirements.txt" ]; then
+          pip install -r requirements.txt
+        fi
+
+    # 4. 检查必要脚本是否存在
+    - name: Check required scripts
+      run: |
+        echo "Checking required Python scripts..."
+        for f in \
+          TMP/m3utotxt.py \
+          TMP/m3utotxtnew.py \
+          TMP/jsnontxt.py \
+          1699.py \
+          TMP/getnew.py \
+          TMP/hack.py \
+          TMP/rihou.py \
+          TMP/zubo.py \
+          fetch_streams.py
+        do
+          if [ -f "$f" ]; then
+            echo "OK: $f"
+          else
+            echo "WARNING: $f not found"
+          fi
+        done
+
+    # 5. 运行 m3utotxt.py
+    - name: Run TMP/m3utotxt.py
+      continue-on-error: true
+      run: |
+        echo "Running TMP/m3utotxt.py..."
+        python TMP/m3utotxt.py
+        echo "TMP/m3utotxt.py completed."
+
+    # 6. 运行 m3utotxtnew.py
+    - name: Run TMP/m3utotxtnew.py
+      continue-on-error: true
+      run: |
+        echo "Running TMP/m3utotxtnew.py..."
+        python TMP/m3utotxtnew.py
+        echo "TMP/m3utotxtnew.py completed."
+
+    # 7. 运行 jsnontxt.py（JSON 转 txt）
+    - name: Run TMP/jsnontxt.py
+      continue-on-error: true
+      run: |
+        echo "Running TMP/jsnontxt.py..."
+        python TMP/jsnontxt.py
+        echo "TMP/jsnontxt.py completed."
+
+    # 8. 运行其他脚本
+    - name: Run 1699.py
+      continue-on-error: true
+      run: |
+        echo "Running 1699.py..."
+        python 1699.py
+        echo "1699.py completed."
+
+    - name: Run TMP/getnew.py
+      continue-on-error: true
+      run: |
+        echo "Running TMP/getnew.py..."
+        python TMP/getnew.py
+        echo "TMP/getnew.py completed."
+
+    - name: Run TMP/hack.py
+      continue-on-error: true
+      run: |
+        echo "Running TMP/hack.py..."
+        python TMP/hack.py
+        echo "TMP/hack.py completed."
+
+    - name: Run TMP/rihou.py
+      continue-on-error: true
+      run: |
+        echo "Running TMP/rihou.py..."
+        python TMP/rihou.py
+        echo "TMP/rihou.py completed."
+
+    - name: Run TMP/zubo.py
+      continue-on-error: true
+      run: |
+        echo "Running TMP/zubo.py..."
+        python TMP/zubo.py
+        echo "TMP/zubo.py completed."
+
+    # 9. 检查中间输出文件
+    - name: Check generated files
+      run: |
+        echo "Checking generated files..."
+        for f in \
+          TMP/m3utotxt.txt \
+          TMP/m3utotextnew.txt \
+          TMP/jsontxt.txt \
+          TMP/169.txt \
+          TMP/getnew.txt \
+          TMP/hack.txt \
+          TMP/rihou.txt \
+          zubo.txt
+        do
+          if [ -s "$f" ]; then
+            echo "OK: $f ($(wc -l < "$f") lines)"
+          else
+            echo "WARNING: $f missing or empty"
+          fi
+        done
+
+    # 10. 提交中间结果，供 fetch_streams.py 从远程读取最新数据
+    - name: Commit intermediate files
+      run: |
+        git config --global user.name "GitHub Actions"
+        git config --global user.email "actions@github.com"
+
+        for f in \
+          TMP/m3utotxt.txt \
+          TMP/m3utotextnew.txt \
+          TMP/jsontxt.txt \
+          TMP/169.txt \
+          TMP/getnew.txt \
+          TMP/hack.txt \
+          TMP/rihou.txt \
+          zubo.txt
+        do
+          if [ -f "$f" ]; then
+            git add "$f"
+          fi
+        done
+
+        if git diff --cached --quiet; then
+          echo "No changes to intermediate files"
+        else
+          git commit -m "Update intermediate iptv files [$(date +'%Y-%m-%d %H:%M')]"
+          git push origin HEAD:main
+          echo "Intermediate files committed and pushed"
+        fi
+
+    # 11. 运行汇总脚本 fetch_streams.py
+    - name: Run fetch_streams.py
+      run: |
+        echo "Running fetch_streams.py..."
+        python fetch_streams.py
+        echo "fetch_streams.py completed."
+
+    # 12. 检查最终结果 myq.txt
+    - name: Check myq.txt
+      run: |
+        echo "Checking myq.txt..."
+        if [ -s "myq.txt" ]; then
+          echo "OK: myq.txt exists ($(wc -l < myq.txt) lines)"
+        else
+          echo "ERROR: myq.txt does not exist or is empty"
+          exit 1
+        fi
+
+    # 13. 提交最终结果 myq.txt
+    - name: Commit myq.txt
+      run: |
+        git config --global user.name "GitHub Actions"
+        git config --global user.email "actions@github.com"
+
+        git add myq.txt
+
+        if git diff --cached --quiet; then
+          echo "No changes to myq.txt"
+        else
+          git commit -m "Update myq.txt with fetch_streams.py results [$(date +'%Y-%m-%d %H:%M')]"
+          git push origin HEAD:main
+          echo "myq.txt committed and pushed"
+        fi
+
+    # 14. 上传输出文件作为工件
+    - name: Upload output files as artifacts
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: processed-files-${{ github.run_id }}-${{ github.run_attempt }}
+        path: |
+          myq.txt
+          TMP/m3utotxt.txt
+          TMP/m3utotextnew.txt
+          TMP/jsontxt.txt
+          TMP/169.txt
+          TMP/getnew.txt
+          TMP/hack.txt
+          TMP/rihou.txt
+          zubo.txt
+        retention-days: 7
+
+    # 15. 清理和总结
+    - name: Workflow summary
+      if: always()
+      run: |
+        echo "=== Workflow Summary ==="
+        echo "Run ID: ${{ github.run_id }}"
+        echo "Run Number: ${{ github.run_number }}"
+        echo "Run Attempt: ${{ github.run_attempt }}"
+        echo "Workflow: ${{ github.workflow }}"
+        echo "Repository: ${{ github.repository }}"
+        echo "========================="
+        echo "All processing steps completed!"
