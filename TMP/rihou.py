@@ -377,7 +377,7 @@ class TVSourceProcessor:
             # "https://raw.githubusercontent.com/zxmlxw520/5566/refs/heads/main/cjdszb.txt", "test",
             "http://206.187.210.30/sf/yt.php?getlist=proxy", "YTDS",
             "http://62.210.89.250:24696/?list=txt", "rh",
-            "https://raw.githubusercontent.com/jack2713/mynew/refs/heads/main/TMP/temp.txt", "yuchen",
+            #"https://raw.githubusercontent.com/jack2713/mynew/refs/heads/main/TMP/temp.txt", "yuchen",
             "https://raw.githubusercontent.com/swhtv/1/refs/heads/main/swtvlive", "swtv",
             "https://raw.githubusercontent.com/pattry/iptv-action/refs/heads/master/output/ipv4/result.txt", "PT",
             "http://nas.jqcykj.com:88","jqcy",
