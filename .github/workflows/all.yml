@@ -44,7 +44,7 @@ jobs:
         for f in \
           TMP/m3utotxt.py \
           TMP/m3utotxtnew.py \
-          TMP/jsnontxt.py \
+          TMP/jsontxt.py \
           1699.py \
           TMP/getnew.py \
           TMP/hack.py \
@@ -80,8 +80,8 @@ jobs:
       continue-on-error: true
       run: |
         echo "Running TMP/jsnontxt.py..."
-        python TMP/jsnontxt.py
-        echo "TMP/jsnontxt.py completed."
+        python TMP/jsontxt.py
+        echo "TMP/jsontxt.py completed."
 
     # 8. 运行其他脚本
     - name: Run 1699.py
