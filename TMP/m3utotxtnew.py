@@ -178,7 +178,7 @@ for url in urls:
     parse_m3u_content(m3u_content, url, all_channels_dict, group_order)
 
 # 输出到文件
-output_file_path = "TMP/TMP1.txt"
+output_file_path = "TMP/m3utotextnew.txt"
 os.makedirs(os.path.dirname(output_file_path), exist_ok=True)
 
 print(f"\n开始写入文件: {output_file_path}")
