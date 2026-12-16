@@ -6,6 +6,7 @@ JSON URL解析器 - 从配置的URL获取JSON，提取1080p质量的条目并保
 
 import json
 import os
+import re
 import sys
 from pathlib import Path
 from urllib.request import urlopen, Request
@@ -24,10 +25,25 @@ URLS = [
 # ================================================
 
 # 默认配置
-# 脚本位于 TMP/ 下时，仓库根目录为脚本所在目录的上一级，避免受当前工作目录影响
-BASE_DIR = Path(__file__).resolve().parent.parent
+# 输出固定到「脚本所在仓库」的 TMP/jsontxt.txt，不受当前工作目录影响：
+#   脚本在 TMP/ 下   -> 仓库根目录 = 上一级
+#   脚本在仓库根目录 -> 仓库根目录 = 脚本所在目录
+SCRIPT_DIR = Path(__file__).resolve().parent
+BASE_DIR = SCRIPT_DIR.parent if SCRIPT_DIR.name == "TMP" else SCRIPT_DIR
 DEFAULT_OUTPUT = str(BASE_DIR / "TMP" / "jsontxt.txt")
 DEFAULT_QUALITY = "1080p"
+
+
+def candidate_urls(url):
+    """给 GitHub raw 地址追加 jsDelivr 镜像备用地址，raw 连不上时自动切换"""
+    urls = [url]
+    m = re.match(
+        r"https://raw\.githubusercontent\.com/([^/]+)/([^/]+)"
+        r"/(?:refs/heads/)?([^/]+)/(.+)", url)
+    if m:
+        owner, repo, branch, path = m.groups()
+        urls.append(f"https://cdn.jsdelivr.net/gh/{owner}/{repo}@{branch}/{path}")
+    return urls
 
 
 def fetch_json_from_url(url, timeout=60, retries=3):
@@ -42,27 +58,26 @@ def fetch_json_from_url(url, timeout=60, retries=3):
     Returns:
         解析后的JSON数据（列表）
     """
-    print(f"  正在获取: {url[:70]}...")
-    
-    request = Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-    
-    for attempt in range(1, retries + 1):
-        try:
-            with urlopen(request, timeout=timeout) as response:
-                data = json.loads(response.read().decode('utf-8'))
-                return data if isinstance(data, list) else [data]
-        except HTTPError as e:
-            print(f"    HTTP错误 {e.code}: {e.reason}")
-        except URLError as e:
-            print(f"    URL错误: {e.reason}")
-        except json.JSONDecodeError as e:
-            print(f"    JSON解析错误: {e}")
-        except Exception as e:
-            print(f"    未知错误: {e}")
-        if attempt < retries:
-            wait = 3 * attempt
-            print(f"    第 {attempt}/{retries} 次获取失败，{wait} 秒后重试...")
-            time.sleep(wait)
+    for candidate in candidate_urls(url):
+        print(f"  正在获取: {candidate[:80]}...")
+        request = Request(candidate, headers={'User-Agent': 'Mozilla/5.0'})
+        for attempt in range(1, retries + 1):
+            try:
+                with urlopen(request, timeout=timeout) as response:
+                    data = json.loads(response.read().decode('utf-8'))
+                    return data if isinstance(data, list) else [data]
+            except HTTPError as e:
+                print(f"    HTTP错误 {e.code}: {e.reason}")
+            except URLError as e:
+                print(f"    URL错误: {e.reason}")
+            except json.JSONDecodeError as e:
+                print(f"    JSON解析错误: {e}")
+            except Exception as e:
+                print(f"    未知错误: {e}")
+            if attempt < retries:
+                wait = 3 * attempt
+                print(f"    第 {attempt}/{retries} 次获取失败，{wait} 秒后重试...")
+                time.sleep(wait)
     return []
 
 
