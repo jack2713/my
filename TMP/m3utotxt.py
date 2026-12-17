@@ -158,6 +158,7 @@ if __name__ == "__main__":
         ("https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u","测试"),
         ("https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/GNTV.m3u","测试"),
         ("https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/Global.m3u","测试"),
+        ("https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u","Guovin"),
     ]
 
     output_file_path = "TMP/m3utotxt.txt"
@@ -166,7 +167,7 @@ if __name__ == "__main__":
     GROUP_FILTER_KEYWORDS = ["节点", "免費", "四季", "TG", "梯", "内网", "赛事", "移动", "直播","日本","收藏"]
 
     # 行过滤：tvg-name / 显示名 / EXTINF 整行 / URL 任一命中即丢弃
-    LINE_FILTER_KEYWORDS = ["更新", "yshipin", "baheyi"]
+    LINE_FILTER_KEYWORDS = ["更新", "yshipin", "baheyi","jdshipin"]
 
     fetch_m3u_channels_and_save(
         urls,
