@@ -120,8 +120,13 @@ def normalize_url(url: str, ignore_query: bool = False) -> str:
 
 
 def extract_genre_name(line: str) -> str:
-    """从 `段名,#genre#` 这样的标记行中提取段名"""
-    name = line.replace(GENRE, "").strip()
+    """
+    从 `段名,#genre#` 这样的标记行中提取段名。
+    只取 `#genre#` 之前的部分，后面的附加标记一律忽略：
+      `卫视,#genre#`            -> `卫视`
+      `抖音K歌,#genre#,DE=3`    -> `抖音K歌`
+    """
+    name = line.split(GENRE, 1)[0].strip()
     return name.strip(",").strip()
 
 
@@ -363,7 +368,8 @@ class TVSourceProcessor:
         for line in lines:
             if GENRE in line:
                 current_group = extract_genre_name(line) or fallback_group
-                excluded = any(kw.lower() in line.lower() for kw in exclude_lower)
+                # 排除判断只看段名本身，`#genre#` 后面的附加标记（如 DE=3）不参与
+                excluded = any(kw.lower() in current_group.lower() for kw in exclude_lower)
                 continue
 
             if excluded:
