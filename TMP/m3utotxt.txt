@@ -1,16 +1,15 @@
 iptv4,#genre#
 NBA 开拓者 vs 步行者 - 直播4,https://hello.ooo0ooo.top/live/3931823.m3u8
 NBA 开拓者 vs 步行者 - 高清4,https://hello.ooo0ooo.top/play/3931823.m3u8
-NBA 开拓者 vs 步行者 - 原声3,https://pul-tenm.gkykp.com/live/hd-en-2-3931823.m3u8?txSecret=74fd65d0eab65944c6bd161adb165a74&txTime=6B25DE1A
+NBA 开拓者 vs 步行者 - 原声3,https://pul-tenm.gkykp.com/live/hd-en-2-3931823.m3u8?txSecret=9c1684d8cd519b6927f04de6b810ff0c&txTime=6B25E959
 NBA 独行侠 vs 76人 - 直播3,https://hello.ooo0ooo.top/live/3931824.m3u8
 NBA 独行侠 vs 76人 - 高清3,https://hello.ooo0ooo.top/play/3931824.m3u8
-NBA 独行侠 vs 76人 - 原声5,https://pul-tenm.gkykp.com/live/hd-en-2-3931824.m3u8?txSecret=4b7c0c29ddd1c0cae1e77bea6ed9e373&txTime=6B25DE1A
-NCAA 卡宾州立大学 vs 自由大学 - 直播8,https://hello.ooo0ooo.top/live/3951456.m3u8
-NCAA 卡宾州立大学 vs 自由大学 - 原声7,https://pul-tenm.gkykp.com/live/sd-2-3951456.m3u8?txSecret=79be1a09a109b234c0a6050ab27af210&txTime=6B25DE1A
-NCAA 圣十字学院 vs 得州农工大学 - 直播9,https://hello.ooo0ooo.top/live/3951574.m3u8
-NCAA 圣十字学院 vs 得州农工大学 - 原声8,https://pul-tenm.gkykp.com/live/sd-2-3951574.m3u8?txSecret=cafb65384b8d416cbb211b312e515b34&txTime=6B25DE1A
+NBA 独行侠 vs 76人 - 原声5,https://pul-tenm.gkykp.com/live/hd-en-2-3931824.m3u8?txSecret=2e43608e8e1fe2961ab205c865d7e72b&txTime=6B25E959
+NBA 老鹰 vs 掘金 - 直播6,https://hello.ooo0ooo.top/live/3931825.m3u8
+NBA 老鹰 vs 掘金 - 高清6,https://hello.ooo0ooo.top/play/3931825.m3u8
+NBA 老鹰 vs 掘金 - 原声1,https://pul-tenm.gkykp.com/live/hd-en-2-3931825.m3u8?txSecret=003f894696ff5ac6833c93ab8cbed289&txTime=6B25E959
 NCAA 格兰布林大学 vs 杜克大学 - 直播1,https://hello.ooo0ooo.top/live/3953307.m3u8
-NCAA 格兰布林大学 vs 杜克大学 - 原声2,https://pul-tenm.gkykp.com/live/sd-2-3953307.m3u8?txSecret=b499490a9bc6e627cd87d4341a2cc58e&txTime=6B25DE1A
+NCAA 格兰布林大学 vs 杜克大学 - 原声2,https://pul-tenm.gkykp.com/live/sd-2-3953307.m3u8?txSecret=5eb1179fa7827e1d4cf1109b31c1ac2b&txTime=6B25E959
 CCTV1综合,http://8.137.121.66:20241/608807420
 CCTV2财经,http://8.137.121.66:20241/631780532
 CCTV3综艺,http://8.137.121.66:20241/624878271
@@ -1486,7 +1485,6 @@ CCTV卫生健康,https://tv.ygo233.top/relay/ysp-vip-cctvwsjk.m3u8
 大连生活,https://tv.ygo233.top/proxy/dalian-8.m3u8
 大连文体,https://tv.ygo233.top/proxy/dalian-9.m3u8
 辽宁影视剧,https://tv.ygo233.top/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
-辽宁体育休闲,https://tv.ygo233.top/proxy/liaoning-e0bb9a7fd9afa954658bc50d0681cd49.m3u8
 家庭理财,https://tv.ygo233.top/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 金普新闻综合,https://tv.ygo233.top/relay/gdy-1066-1332.m3u8
 广东卫视,https://tv.ygo233.top/proxy/gdtv-43.m3u8
@@ -1644,6 +1642,7 @@ GRTN生活,https://tv.ygo233.top/proxy/gdtv-102.m3u8
 富阳新闻综合,https://tv.ygo233.top/relay/gdy-1181-1482.m3u8
 临平新闻,https://tv.ygo233.top/relay/gdy-2513-3767.m3u8
 建德综合,https://tv.ygo233.top/relay/gdy-187-1176.m3u8
+乐清综合,https://tv.ygo233.top/relay/gdy-170-1356.m3u8
 乐清新闻,https://tv.ygo233.top/relay/gdy-171-1356.m3u8
 永嘉新闻综合,https://tv.ygo233.top/relay/gdy-1335-2768.m3u8
 仙居新闻综合,https://tv.ygo233.top/relay/gdy-1603-2515.m3u8
