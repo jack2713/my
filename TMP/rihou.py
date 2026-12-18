@@ -63,9 +63,9 @@ RULE_SETS: Dict[str, Dict] = {
     },
     "2": {
         "name": "轻度（不做段排除，只清推广行）",
-        "exclude_sections": ["明星","移动","联通","内网",],
+        "exclude_sections": ["明星","移动","联通","内网","酒店","体育","随机",],
         "exclude_lines": [
-            "盗源", "打赏", "购买", "shorturl", "更新", "group", "合集",
+            "盗源", "打赏", "购买", "shorturl", "更新", "group", "合集","bobohome.ignorelist.com","bztv.tvbus.cc","iptv.raind.fun",
         ],
     },
 }
