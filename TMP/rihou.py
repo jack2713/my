@@ -68,10 +68,9 @@ RULE_SETS: Dict[str, Dict] = {
     },
     "2": {
         "name": "轻度（不做段排除，只清推广行）",
-        "exclude_sections": ["轮播","明星","移动","联通","内网",],
+        "exclude_sections": ["明星","移动","联通","内网",],
         "exclude_lines": [
             "盗源", "打赏", "购买", "shorturl", "更新", "group", "合集",
-            "huya", "douyu", "catvod", "iill.top", "cfss.cc",
         ],
     },
 }
@@ -504,12 +503,12 @@ class TVSourceProcessor:
 
 def main() -> None:
     processor = TVSourceProcessor(
-        by_line=True,
-        by_url=True,
-        by_name=False,
-        normalize_url_flag=True,
-        ignore_query=False,
-        cross_genre_dedup=True,
+        by_line=True,            # 整行完全相同 → 只留第一次
+        by_url=True,             # 播放地址相同 → 只留第一次
+        by_name=False,           # 频道名相同 → 只留第一次（需要就改 True）
+        normalize_url_flag=True,  # 地址规范化后再比，避免 http://A.com/x/ 与 http://a.com/x 被当成两个
+        ignore_query=False,      # True 则忽略 ?a=1 这类参数差异
+        cross_genre_dedup=True,  # 同一地址在所有段中只出现一次
     )
 
     output_path = os.path.join(TMP_DIR, OUTPUT_NAME)
