@@ -169,7 +169,7 @@ def main():
     urls = [
         'https://raw.githubusercontent.com/jack2713/my/refs/heads/main/TMP/mytemp.txt', 
         'https://raw.githubusercontent.com/jack2713/my/refs/heads/main/TMP/mytemp01.txt',
-        'https://raw.githubusercontent.com/WangMCweijia/m3u-auto/refs/heads/main/out/live.txt',
+        #'https://raw.githubusercontent.com/WangMCweijia/m3u-auto/refs/heads/main/out/live.txt',
         'https://raw.githubusercontent.com/jack2713/my/refs/heads/main/TMP/TMP.txt',
         #'https://raw.githubusercontent.com/jack2713/mynew/refs/heads/main/TMP/s.txt',
         'https://raw.githubusercontent.com/jack2713/my/refs/heads/main/TMP/m3utotxt.txt',
