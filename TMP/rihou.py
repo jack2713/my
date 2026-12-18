@@ -3,20 +3,27 @@
 """
 直播源聚合处理工具
 
-流程：抓取 → 段级排除 → 内容行过滤 → 多维去重 → 按段输出
+流程：抓取 → 段级排除 → 内容行过滤 → 多维去重 → 输出（原始段名|频道名,地址）
+
+输出格式：每行 `原始段名|频道名,地址`
+  例：卫视|重庆卫视,http://38.75.136.137:98/gslb/dsdqca/cqwshd.m3u8?auth=test20251009
+  段名 = 源文件里该行所属的 `#genre#` 分段名（如 卫视 / 央视 / 地方）
+  当源文件没有任何 `#genre#` 分段时，段名回退为配置里该 URL 对应的组名
+  （配置组名此时仅作来源标识，不进入正常输出行的前缀）
 
 去重维度（可自由组合）：
   by_line        整行完全相同，只保留第一次            默认开
   by_url         播放地址相同，只保留第一次            默认开
   by_name        频道名相同，只保留第一次              默认关
 配合：
-  normalize_url  地址规范化后再比较（scheme/host 小写、去尾部斜杠、去 fragment）
+  normalize_url  地址规范化后再比较
   cross_genre    跨段共享去重集合（同一地址全局只出现一次）  默认开
 """
 
 import os
 import re
 import sys
+from collections import OrderedDict
 from typing import Dict, List, Optional, Sequence, Set, Tuple
 from urllib.parse import urlsplit, urlunsplit
 
@@ -24,13 +31,17 @@ import requests
 
 GENRE = "#genre#"
 
+# 输出目录与文件名
+TMP_DIR = "TMP"
+OUTPUT_NAME = "rihou.txt"
+
 # 全局排除关键词定义（用于分类排除）
 EXCLUDE_KEYWORDS = [
-    "轮播", "测试", "赛事", "内网", "限", "歌曲", "移动",
+    "轮播", "测试", "移动", "赛事", "内网", "限", "歌曲", "移动",
     "联通", "私密", "少儿", "体育", "记录", "听书", "老年", "解说", "监控",
     "DJ", "加入", "(内)", "韩剧", "专用", "动漫", "非诚", "向前冲", "百分百",
     "集结号", "好野", "行不行", "更新", "国际影院", "专用", "上海综合", "江西综合",
-    "电台", "定制", "综艺", "电视剧", "广场舞", "戏曲", "风景",
+    "虎牙", "斗鱼", "电台", "定制", "综艺", "电视剧", "广场舞", "戏曲", "风景",
     "游戏", "梯", "TG", "三网2", "NBA", "直播", "四季", "内网", "测试", "更新",
     "點播",
 ]
@@ -42,6 +53,25 @@ CONTENT_FILTER_KEYWORDS = [
     "woshinibaba", "cfss.cc", "75.127.89.169", "ottiptv", "P2p", "111.56.90.5",
     "47.92.252.72", "合集", "huya", "douyu", "iptv.852851.xyz", "catvod",
 ]
+
+# ==================== 规则集定义 ====================
+RULE_SETS: Dict[str, Dict] = {
+    "1": {
+        "name": "严格（全量关键词）",
+        "exclude_sections": EXCLUDE_KEYWORDS,
+        "exclude_lines": CONTENT_FILTER_KEYWORDS,
+    },
+    "2": {
+        "name": "轻度（不做段排除，只清推广行）",
+        "exclude_sections": ["轮播","明星","移动","联通","内网",],
+        "exclude_lines": [
+            "盗源", "打赏", "购买", "shorturl", "更新", "group", "合集",
+            "huya", "douyu", "catvod", "iill.top", "cfss.cc",
+        ],
+    },
+}
+
+DEFAULT_RULE_SET = "1"
 
 URL_RE = re.compile(r"https?://\S+", re.IGNORECASE)
 SCHEME_RE = re.compile(r"^[a-zA-Z][a-zA-Z0-9+.\-]*://")
@@ -56,11 +86,7 @@ def split_channel(line: str) -> Tuple[str, str]:
 
 
 def extract_url(line: str) -> str:
-    """
-    从一行里提取播放地址，取不到返回空串。
-    优先把逗号后的完整内容当地址（保留 rtmp://、webview:// 等协议，
-    避免 webview://http://x 被误判成和 http://x 是同一个源）。
-    """
+    """从一行里提取播放地址，取不到返回空串"""
     name, rest = split_channel(line)
     if rest and SCHEME_RE.match(rest):
         return rest
@@ -69,15 +95,11 @@ def extract_url(line: str) -> str:
 
 
 def normalize_url(url: str, ignore_query: bool = False) -> str:
-    """
-    地址规范化，让「写法不同但实际同一个源」能被识别：
-      HTTP://A.COM/x/  ==  http://a.com/x  ==  http://a.com/x#frag
-    """
+    """地址规范化，让写法不同但实际同一个源能被识别"""
     url = url.strip()
     if not url:
         return url
 
-    # 一个频道挂多个地址（用 # 分隔）时逐段规范化
     if url.count("://") > 1 and "#" in url:
         return "#".join(normalize_url(u, ignore_query) for u in url.split("#"))
 
@@ -96,6 +118,13 @@ def normalize_url(url: str, ignore_query: bool = False) -> str:
         "" if ignore_query else parts.query,
         "",  # fragment 不参与比较
     ))
+
+
+def extract_genre_name(line: str) -> str:
+    """从 `段名,#genre#` 这样的标记行中提取段名"""
+    name = line.replace(GENRE, "").strip()
+    name = name.strip(",").strip()
+    return name
 
 
 class Deduplicator:
@@ -140,7 +169,6 @@ class Deduplicator:
         """命中重复返回维度名，否则登记各维度 key 并返回 None"""
         name, url = split_channel(line)
         if not SCHEME_RE.match(url):
-            # 兼容 `名称 地址` 空格分隔、或整行就是地址的写法
             url = extract_url(line)
 
         candidates: List[Tuple[str, str]] = []
@@ -172,10 +200,9 @@ class TVSourceProcessor:
                  cross_genre_dedup: bool = True,
                  timeout: int = 30,
                  retries: int = 2):
-        # 按 (url, genre_name) 对存储
-        self.url_genre_pairs: List[Tuple[str, str]] = []
-        # 按 genre 分组存储原始行
-        self.genre_lines: Dict[str, List[str]] = {}
+        # 统一存储：每项 (原始段名, 频道行) —— 频道行是 `频道名,地址`
+        self.all_lines: List[Tuple[str, str]] = []
+        self.total_raw_lines = 0
 
         self.session = requests.Session()
         self.session.headers.update({
@@ -187,6 +214,7 @@ class TVSourceProcessor:
         self.timeout = timeout
         self.retries = retries
         self.cross_genre_dedup = cross_genre_dedup
+
         self.dedup = Deduplicator(
             by_line=by_line,
             by_url=by_url,
@@ -196,28 +224,45 @@ class TVSourceProcessor:
         )
 
     # ---------------- 配置解析 ----------------
-    def parse_urls_config(self, urls_config: Sequence[str]) -> List[Tuple[str, str]]:
-        """
-        支持两种格式：
-          1. 旧格式: ["url1", "url2", ...]
-          2. 新格式: ["url1", "段名1", "url2", "段名2", ...]
-        """
-        pairs: List[Tuple[str, str]] = []
+    def parse_urls_config(self, urls_config: Sequence) -> List[Tuple[str, str, str]]:
+        """支持三种写法，返回 [(url, 兜底组名, 规则集ID), ...]"""
+        pairs: List[Tuple[str, str, str]] = []
         i = 0
-        while i < len(urls_config):
-            url = urls_config[i]
-            if i + 1 < len(urls_config) and not urls_config[i + 1].startswith("http"):
-                genre = urls_config[i + 1]
-                i += 2
-            else:
-                genre = "default"
+        n = len(urls_config)
+
+        while i < n:
+            item = urls_config[i]
+
+            if isinstance(item, (tuple, list)):
+                url = str(item[0])
+                genre = str(item[1]) if len(item) > 1 else "default"
+                rule = str(item[2]) if len(item) > 2 else DEFAULT_RULE_SET
                 i += 1
-            pairs.append((url, genre))
+                pairs.append((url, genre, rule))
+                continue
+
+            url = str(item)
+            i += 1
+            genre = "default"
+            rule = DEFAULT_RULE_SET
+
+            if i < n and isinstance(urls_config[i], str):
+                nxt = urls_config[i]
+                if not nxt.startswith("http") and nxt not in RULE_SETS:
+                    genre = nxt
+                    i += 1
+
+            if i < n and isinstance(urls_config[i], str) and urls_config[i] in RULE_SETS:
+                rule = urls_config[i]
+                i += 1
+
+            pairs.append((url, genre, rule))
 
         self.url_genre_pairs = pairs
-        print(f"URL配置解析: {len(pairs)}个源")
-        for url, genre in pairs:
-            print(f"  [{genre}] {url}")
+        print(f"URL配置解析: {len(pairs)} 个源")
+        for url, genre, rule in pairs:
+            name = RULE_SETS.get(rule, {}).get("name", "未定义")
+            print(f"  [{genre}] 规则集{rule}({name})  {url}")
         return pairs
 
     # ---------------- 抓取 ----------------
@@ -239,7 +284,6 @@ class TVSourceProcessor:
 
     @staticmethod
     def _decode(resp: requests.Response) -> str:
-        """优先按 UTF-8 严格解码，失败再依次尝试探测编码与 GB18030"""
         raw = resp.content
         for enc in ("utf-8", resp.apparent_encoding, "gb18030"):
             if not enc:
@@ -250,139 +294,188 @@ class TVSourceProcessor:
                 continue
         return raw.decode("utf-8", errors="replace")
 
-    def fetch_multiple_urls(self, urls_config: Sequence[str]) -> bool:
-        pairs = self.parse_urls_config(urls_config)
-        total_lines = 0
+    def _get_rule_set(self, rule_id: str) -> Dict:
+        rule_set = RULE_SETS.get(rule_id)
+        if rule_set is None:
+            print(f"  警告: 规则集 {rule_id} 未定义，回退到规则集 {DEFAULT_RULE_SET}")
+            rule_set = RULE_SETS[DEFAULT_RULE_SET]
+        return rule_set
 
-        for url, genre in pairs:
+    def fetch_multiple_urls(self, urls_config: Sequence) -> bool:
+        pairs = self.parse_urls_config(urls_config)
+        total_raw = 0
+        total_kept = 0
+
+        for url, fallback_group, rule in pairs:
             lines = self.fetch_url_content(url)
             if not lines:
                 continue
-            self.genre_lines.setdefault(genre, []).extend(lines)
-            total_lines += len(lines)
 
-        print(f"总计: {total_lines} 行, {len(self.genre_lines)} 个段")
-        return total_lines > 0
+            raw_count = len(lines)
+            rule_set = self._get_rule_set(rule)
 
-    # ---------------- 段级排除 ----------------
-    def remove_excluded_sections(self, lines: List[str]) -> List[str]:
-        """整段丢弃：段名命中 EXCLUDE_KEYWORDS 的段，连标记行一起删除"""
+            # 1) 段过滤 + 提取每行的原始段名（元组形式）
+            items = self.remove_excluded_sections(
+                lines, rule_set["exclude_sections"], fallback_group
+            )
+            after_section = len(items)
+
+            # 2) 行内容过滤（保留段名标签）
+            items = self.filter_content_lines(items, rule_set["exclude_lines"])
+
+            print(f"  规则集{rule}: {raw_count} 行 → 段排除后 {after_section} 行 "
+                  f"→ 行过滤后 {len(items)} 行")
+
+            if not items:
+                print("  过滤后无内容，跳过该源")
+                continue
+
+            self.all_lines.extend(items)
+            total_raw += raw_count
+            total_kept += len(items)
+
+        self.total_raw_lines = total_raw
+        groups = {g for g, _ in self.all_lines}
+        print(f"总计: 原始 {total_raw} 行 → 规则过滤后 {total_kept} 行, "
+              f"{len(groups)} 个段")
+        return total_kept > 0
+
+    # ---------------- 过滤（由规则集驱动，保留段名元信息） ----------------
+    def remove_excluded_sections(self,
+                                 lines: List[str],
+                                 exclude_words: Sequence[str],
+                                 fallback_group: str) -> List[Tuple[str, str]]:
+        """
+        段过滤 + 段名提取。
+        返回 [(段名, 频道行), ...]：
+          - 遇到 `段名,#genre#` 行时更新当前段名（并判断整段是否被排除）
+          - 被排除的段：段名标记行与段内所有行一起丢弃
+          - 未排除的段：只输出频道行，段名标记行本身不再输出（段名作为元信息携带）
+          - 若源文件开头就没有 #genre#（纯 URL 列表），全部使用 fallback_group 作为段名
+        exclude_words 为空时不做段排除，但仍会正确提取段名。
+        """
         if not lines:
             return []
 
-        result: List[str] = []
+        result: List[Tuple[str, str]] = []
         excluded = False
+        current_group = fallback_group
+        exclude_lower = [kw.lower() for kw in exclude_words] if exclude_words else []
 
         for line in lines:
             if GENRE in line:
-                excluded = any(kw in line for kw in EXCLUDE_KEYWORDS)
-                if excluded:
-                    continue          # 被排除段的标记行也不保留
-                result.append(line)
+                # 段标记行：更新段名 + 判断是否整段排除
+                current_group = extract_genre_name(line) or fallback_group
+                excluded = any(kw.lower() in line.lower() for kw in exclude_lower)
                 continue
 
-            if not excluded:
-                result.append(line)
+            if excluded:
+                continue
+
+            result.append((current_group, line))
 
         return result
 
-    # ---------------- 行过滤 + 去重 ----------------
-    def remove_genre_lines_and_deduplicate(self, lines: List[str]) -> List[str]:
-        """删除 genre 行 → 内容关键词过滤 → 多维去重"""
-        result: List[str] = []
-        filtered = 0
-        duplicated = 0
+    def filter_content_lines(self,
+                             items: List[Tuple[str, str]],
+                             exclude_words: Sequence[str]) -> List[Tuple[str, str]]:
+        """行过滤：对频道行匹配关键词，命中丢弃；段名标签保持不变"""
+        if not items:
+            return []
+        if not exclude_words:
+            return list(items)
 
-        for line in lines:
-            if GENRE in line:
-                continue
-            if not line.strip():
-                continue
+        lowered = [kw.lower() for kw in exclude_words]
+        return [
+            (group, ln) for group, ln in items
+            if not any(kw in ln.lower() for kw in lowered)
+        ]
 
-            lower = line.lower()
-            if any(kw.lower() in lower for kw in CONTENT_FILTER_KEYWORDS):
-                filtered += 1
-                continue
+    # ---------------- 去重 + 拼输出行 ----------------
+    def process_lines(self) -> List[str]:
+        """
+        对 self.all_lines 去重，返回最终输出行列表。
+        每行格式：`段名|频道名,地址`
+        去重范围由 cross_genre_dedup 决定：
+          True  → 跨段全局去重（同一地址只保留第一次出现的那一行）
+          False → 按段独立去重（每段内部单独维护去重集合）
+        """
+        if not self.all_lines:
+            return []
 
-            if self.dedup.is_duplicate(line):
-                duplicated += 1
-                continue
+        results: List[str] = []
 
-            result.append(line)
+        if self.cross_genre_dedup:
+            print(f"\n全局去重（跨段）: {len(self.all_lines)} 行")
+            dup = 0
+            for group, line in self.all_lines:
+                if self.dedup.is_duplicate(line):
+                    dup += 1
+                    continue
+                results.append(f"{group}|{line}")
+            print(f"  去重 {dup} 行 | 保留 {len(results)} 行")
+        else:
+            grouped: "OrderedDict[str, List[str]]" = OrderedDict()
+            for group, line in self.all_lines:
+                grouped.setdefault(group, []).append(line)
 
-        print(f"  内容过滤 {filtered} 行 | 去重 {duplicated} 行 | 保留 {len(result)} 行")
-        return result
-
-    def process_genre_lines(self) -> Dict[str, List[str]]:
-        processed: Dict[str, List[str]] = {}
-
-        for genre, lines in self.genre_lines.items():
-            print(f"\n处理段: {genre} ({len(lines)} 行)")
-
-            # 每段独立去重时，先清空集合
-            if not self.cross_genre_dedup:
+            for group, lines in grouped.items():
                 self.dedup.reset()
+                print(f"\n处理段: {group} ({len(lines)} 行)")
+                dup = 0
+                for line in lines:
+                    if self.dedup.is_duplicate(line):
+                        dup += 1
+                        continue
+                    results.append(f"{group}|{line}")
+                print(f"  去重 {dup} 行 | 保留 {len(lines) - dup} 行")
 
-            filtered = self.remove_excluded_sections(lines)
-            if not filtered:
-                print("  排除后无内容")
-                continue
-
-            final = self.remove_genre_lines_and_deduplicate(filtered)
-            if final:
-                processed[genre] = final
-
-        return processed
+        return results
 
     # ---------------- 输出 ----------------
-    def save_to_file(self, genre_lines: Dict[str, List[str]], filename: str) -> bool:
-        """每个段以 `段名,#genre#` 开头，段间空一行"""
+    def save_to_file(self, lines: List[str], filename: str) -> bool:
+        """每行格式：段名|频道名,地址；不再有 #genre# 分段"""
         try:
-            content: List[str] = []
-            for genre, lines in genre_lines.items():
-                content.append(f"{genre},{GENRE}")
-                content.extend(lines)
-                content.append("")
-
-            while content and content[-1] == "":
-                content.pop()
-
             out_dir = os.path.dirname(filename)
             if out_dir:
                 os.makedirs(out_dir, exist_ok=True)
 
             with open(filename, "w", encoding="utf-8") as f:
-                f.write("\n".join(content) + "\n")
+                f.write("\n".join(lines) + "\n")
 
             file_size = os.path.getsize(filename)
-            print(f"\n保存: {filename} ({len(content)}行, {file_size}字节)")
-            for genre, lines in genre_lines.items():
-                print(f"  [{genre}] {len(lines)} 个频道")
+            print(f"\n保存: {os.path.abspath(filename)} "
+                  f"({len(lines)}行, {file_size}字节)")
+
+            group_count: Dict[str, int] = {}
+            for line in lines:
+                group = line.split("|", 1)[0]
+                group_count[group] = group_count.get(group, 0) + 1
+            for g, c in group_count.items():
+                print(f"  [{g}] {c} 个频道")
+
             return True
         except Exception as exc:  # noqa: BLE001
             print(f"保存失败: {exc}")
             return False
 
     # ---------------- 主流程 ----------------
-    def process(self, output_file_path: str) -> bool:
+    def process(self) -> bool:
         print("开始处理直播源")
 
-        # URL配置：url, 段名 交替排列
+        # (URL, 兜底组名, 规则集ID)
+        # 注：兜底组名仅当该源文件内部没有 #genre# 分段时，用作输出前缀；
+        #     有 #genre# 分段时，输出前缀一律使用原始段名。
         urls = [
-            "https://raw.githubusercontent.com/WangMCweijia/m3u-auto/refs/heads/main/out/live.txt","hycg",
-            "https://raw.githubusercontent.com/bj123sd/hycg/refs/heads/main/tv.txt","hycg",
-            "http://wangziduoqing.com/yuan/zb.txt", "yuan",
-            # "http://rihou.cc:555/gggg.nzk", "rihou",
-            "https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt", "test",
-            # "https://raw.githubusercontent.com/zxmlxw520/5566/refs/heads/main/cjdszb.txt", "test",
-            "http://206.187.210.30/sf/yt.php?getlist=proxy", "YTDS",
-            "http://62.210.89.250:24696/?list=txt", "rh",
-            #"https://raw.githubusercontent.com/jack2713/mynew/refs/heads/main/TMP/temp.txt", "yuchen",
-            "https://raw.githubusercontent.com/swhtv/1/refs/heads/main/swtvlive", "swtv",
-            "https://raw.githubusercontent.com/pattry/iptv-action/refs/heads/master/output/ipv4/result.txt", "PT",
-            "https://raw.githubusercontent.com/niefeng712/iptv-lunbo-auto/refs/heads/main/dist/all.txt","AUTO",
-            "http://nas.jqcykj.com:88","jqcy",
-            "https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/zubo_all.txt","组播",
+            ("http://wangziduoqing.com/yuan/zb.txt", "yuan", "2"),
+            # ("http://rihou.cc:555/gggg.nzk", "rihou", "1"),
+            ("https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt", "test", "1"),
+            # ("https://raw.githubusercontent.com/zxmlxw520/5566/refs/heads/main/cjdszb.txt", "test", "1"),
+            ("http://206.187.210.30/sf/yt.php?getlist=proxy", "YTDS", "2"),
+            ("http://62.210.89.250:24696/?list=txt", "rh", "2"),
+            ("https://raw.githubusercontent.com/jack2713/mynew/refs/heads/main/TMP/temp.txt", "yuchen", "1"),
+            ("https://raw.githubusercontent.com/swhtv/1/refs/heads/main/swtvlive", "swtv", "1"),
+            ("https://raw.githubusercontent.com/pattry/iptv-action/refs/heads/master/output/ipv4/result.txt", "PT", "1"),
         ]
 
         print(f"源URL: {len(urls)}个配置项")
@@ -391,13 +484,13 @@ class TVSourceProcessor:
             print("无内容可处理")
             return False
 
-        raw_total = sum(len(v) for v in self.genre_lines.values())
-        processed = self.process_genre_lines()
+        raw_total = self.total_raw_lines or len(self.all_lines)
+        processed = self.process_lines()
         if not processed:
             print("处理后无内容")
             return False
 
-        final_total = sum(len(v) for v in processed.values())
+        final_total = len(processed)
 
         print("\n" + "=" * 50)
         print(f"原始 {raw_total} 行 → 最终 {final_total} 行")
@@ -405,23 +498,23 @@ class TVSourceProcessor:
         print(f"去重范围：{'跨段全局' if self.cross_genre_dedup else '每段独立'}")
         print("=" * 50)
 
-        return self.save_to_file(processed, output_file_path)
+        return self.save_to_file(processed, os.path.join(TMP_DIR, OUTPUT_NAME))
 
 
 def main() -> None:
-    output_file_path = "TMP/rihou.txt"
-
     processor = TVSourceProcessor(
-        by_line=True,            # 整行完全相同 → 只留第一次
-        by_url=True,             # 播放地址相同 → 只留第一次
-        by_name=False,           # 频道名相同 → 只留第一次（需要就改 True）
-        normalize_url_flag=True,  # 地址规范化后再比，避免 http://A.com/x/ 与 http://a.com/x 被当成两个
-        ignore_query=False,      # True 则忽略 ?a=1 这类参数差异
-        cross_genre_dedup=True,  # 同一地址在所有段中只出现一次
+        by_line=True,
+        by_url=True,
+        by_name=False,
+        normalize_url_flag=True,
+        ignore_query=False,
+        cross_genre_dedup=True,
     )
 
-    if processor.process(output_file_path) and os.path.exists(output_file_path):
-        print(f"文件位置: {os.path.abspath(output_file_path)}")
+    output_path = os.path.join(TMP_DIR, OUTPUT_NAME)
+
+    if processor.process() and os.path.exists(output_path):
+        print(f"文件位置: {os.path.abspath(output_path)}")
         sys.exit(0)
 
     print("处理失败")
