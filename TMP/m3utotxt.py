@@ -157,7 +157,6 @@ if __name__ == "__main__":
         ("https://raw.githubusercontent.com/patshin/cn-world-iptv/main/docs/live.m3u","CWI"),
         ("https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u","测试"),
         ("https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/GNTV.m3u","测试"),
-        ("https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/Global.m3u","测试"),
         ("https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u","Guovin"),
     ]
 
