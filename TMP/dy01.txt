@@ -1,4 +1,354 @@
 港台,#genre#
+鳳凰中文,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=2
+鳳凰中文(备),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=1
+鳳凰資訊,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=2
+鳳凰資訊(备),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=1
+鳳凰香港,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=129&s=11
+鳳凰香港(备),http://173.208.234.146/live/fhxg.m3u8
+香港國際衛視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=2
+TVB無綫新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=2
+TVB無綫新聞(备),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=1
+TVB娛樂新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=2
+TVB娛樂新聞(备),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=1
+Now新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=2
+TVB翡翠,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=2
+TVB翡翠臺(4K),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=1
+TVB翡翠臺,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=1
+TVB翡翠臺(新加坡),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=1
+TVB_Plus,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=2
+香港面包臺,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=2
+TVB星河(粵),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=2
+TVB星河(國),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=2
+TVB武俠(粵),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=2
+TVB武俠(國),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=2
+TVBE,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=2
+澳門Macau,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=46&s=2
+澳門體育,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=48&s=2
+澳門綜藝,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=49&s=2
+澳門蓮花,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=50&s=2
+澳門資訊,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=54&s=2
+新媒體C+,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=52&s=2
+巴士的AITV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=53&s=2
+TVBS新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=3
+中天新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=3
+中視新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=3
+華視新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=3
+寰宇新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=3
+寰宇新聞台灣,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=3
+鏡新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=3
+東森新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=3
+民視新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=3
+LIVE三立,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=3
+三立INEWS,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=3
+臺視新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=8
+三立新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=8
+非凡新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=8
+年代新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=57&s=2
+AI新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=9
+半島國際新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=53&s=5
+FOX NEWS,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=47&s=5
+JET綜合,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=58&s=2
+華視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=3
+民視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=3
+公視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=3
+台視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=3
+中視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=3
+影迷數位紀實,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=46&s=4
+CNEX視納華仁紀實,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=47&s=4
+Love Nature,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=48&s=4
+History 歷史,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=49&s=4
+MagellanTV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=50&s=4
+BBC_Earth,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=51&s=4
+BBC Lifestyle,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=52&s=4
+動物星球,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=53&s=4
+CI 罪案偵查頻道,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=54&s=4
+亞洲旅遊,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=55&s=4
+愛爾達生活旅遊,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=56&s=4
+幸福空間居家,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=57&s=4
+LUXE TV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=58&s=4
+TVBSHD,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=3
+TVBS精采,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=3
+TVBS歡樂,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=3
+TVBS綜藝,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=3
+TVBS台劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=3
+靖天卡通,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=3
+靖洋卡通,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=3
+靖洋戲劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=3
+靖天綜合,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=25&s=3
+靖天資訊,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=3
+靖天歡樂,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=3
+靖天映畫,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=3
+靖天戲劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=3
+靖天電影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=3
+靖天育樂,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=3
+靖天日本,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=3
+靖天國際,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=33&s=3
+龍華卡通,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=3
+龍華洋片,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=35&s=3
+龍華日韓,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=3
+龍華偶像,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=3
+龍華經典,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=3
+龍華戲劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=3
+龍華電影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=3
+民視台灣,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=3
+民視第一,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=3
+民視旅遊,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=43&s=3
+民視影劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=44&s=3
+民視綜藝,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=45&s=3
+八大精彩,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=46&s=3
+八大綜合,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=47&s=3
+八大娱乐,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=48&s=3
+東森中國,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=49&s=3
+東森財經,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=50&s=3
+三立臺灣,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=51&s=3
+三立綜合,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=52&s=3
+三立都會,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=53&s=3
+三立戲劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=54&s=3
+TVB Plus,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=1
+亞洲劇臺,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=1
+戲曲臺,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=1
+TVB少兒,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=1
+美亞電影臺,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=1
+Thrill,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=1
+天映經典頻道,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=1
+PopC,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=1
+myTV TVB FREE,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=1
+myTV TVB 18臺,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=1
+TVB EYT,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=1
+TVB識食,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=1
+TVB識嘆,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=1
+TVB Music,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=1
+TVB煲劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=1
+TVB劇場,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=1
+TVB話當年,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=25&s=1
+TVB Sports,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=1
+東森新聞(美),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=1
+中旺電視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=1
+東森美洲,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=1
+東森超視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=1
+TVBS亞洲,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=1
+英超2,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=1
+博斯運動一,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=4
+博斯運動二,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=4
+博斯高球一,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=4
+博斯高球二,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=4
+博斯魅力,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=4
+博斯網球,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=4
+博斯無限,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=4
+博斯無限二,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=4
+緯來綜合,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=4
+緯來育樂,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=4
+緯來戲劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=4
+緯來日本,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=4
+緯來體育,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=4
+壹新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=106&s=11
+壹電影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=107&s=11
+壹綜合,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=108&s=11
+八大第壹,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=109&s=11
+八大戲劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=110&s=11
+EVE戲劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=111&s=11
+EVE旅遊,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=112&s=11
+好萊烏電影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=113&s=11
+東森電影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=114&s=11
+東森綜合,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=115&s=11
+東森洋片,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=116&s=11
+東森戲劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=117&s=11
+東森幼幼,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=118&s=11
+緯來體育,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=119&s=11
+緯來電影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=120&s=11
+龍華電視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=121&s=11
+霹靂臺灣,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=122&s=11
+CINEMAX,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=123&s=11
+年代much,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=124&s=11
+龍祥電影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=125&s=11
+小公視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=126&s=11
+中天新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=141&s=11
+中天綜合,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=127&s=11
+中天娛樂,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=128&s=11
+有線18賽馬,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=130&s=11
+CNN,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=139&s=11
+法國時尚,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=140&s=11
+國家地理野生,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=142&s=11
+star movies,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=143&s=11
+HBO_HD,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=4
+HBOSignature,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=4
+HBOHits,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=4
+HBO family,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=4
+ViuTV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=2
+ViuTV6,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=2
+HOY76,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=2
+hoy78,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=2
+RTHK32,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=2
+Now爆谷(粵),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=2
+Now星影(粵),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=2
+Now星影(國),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=2
+Now爆谷(國),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=2
+Now華劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=2
+NowPlus,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=2
+MYTV华语剧,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=5
+MYTV粤语片,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=5
+创世电视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=5
+TVB-獎門人,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=5
+TVB-金曲,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=5
+澳视澳门,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=5
+中国电影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=5
+PET CLUB TV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=25&s=5
+豬哥亮歌廳秀,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=5
+台視財經,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=5
+第1商業,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=5
+爱奇艺,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=5
+寰宇財經,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=5
+原住民電視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=5
+天才衝衝衝,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=9
+萬秀豬王,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=9
+現代嘉慶君,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=9
+車迷TV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=5
+Global Trekker,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=33&s=5
+滾動力rollor,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=5
+INULTRA,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=35&s=5
+韓國娛樂KMTV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=5
+fun探索娛樂,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=5
+金光布袋戲,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=5
+TV5MOND生活時尚,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=5
+CinemaWorld,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=5
+Lifetime 娛樂頻道,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=5
+電影原聲CMusic,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=5
+CNBC Asia,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=43&s=5
+CNA新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=44&s=5
+TRACE Urban,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=45&s=5
+黃金翡翠台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=46&s=5
+Mezzo Live,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=48&s=5
+FRANCE24,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=49&s=5
+時尚運動X,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=50&s=5
+GINX Esports TV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=51&s=5
+Bloomberg TV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=52&s=5
+东森综合二,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=54&s=5
+SMART知識,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=55&s=5
+生命電視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=56&s=5
+CLASSICA 古典樂,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=57&s=5
+灣聲線上音樂廳,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=58&s=5
+人間衛視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=59&s=5
+大愛電視,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=60&s=5
+大愛二台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=61&s=5
+好消息,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=62&s=5
+好消息2,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6
+NowNBA,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=2
+Now體育,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=25&s=2
+Now紫金,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=2
+Now英超,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=2
+NowSports1,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=2
+NowSports2,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=2
+NowSports3,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=2
+NowSports4,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=2
+NowSports5,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=2
+NowSports6,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=33&s=2
+NowSports7,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=2
+TNTSports2,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=7
+TNTSports3,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=7
+TNTSports4,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=7
+beINSports1,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=7
+beINSports2,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=7
+beINSports3,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=7
+beINSports XTRA,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=7
+TSN1,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=7
+TSN2,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=7
+TSN3,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=7
+TSN4,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=7
+TSN5,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=7
+欧洲体育1,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=7
+欧洲体育2,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=7
+ESPNU,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=7
+ESPN,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=7
+ESPN2,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=7
+NBA TV INTERNATIONAL,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=7
+NBA SportsNet 360,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=7
+JSports1,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=7
+JSports2,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=7
+JSports3,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=7
+JSports4,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=7
+博斯無限,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=7
+UFC,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=33&s=7
+NBATV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=7
+RED BULL TV 红牛极限运动,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=35&s=7
+WWE,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=7
+getwin sport運動,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=7
+TRACE Sport Stars,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=7
+GINX Esports TV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=7
+智林體育,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=7
+甘霖體育,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=7
+MyVideo體育,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=7
+DAZN體育,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=43&s=7
+NOW英超,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=44&s=7
+勁爆體育,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=45&s=7
+ESPN3,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=46&s=7
+ESPN4,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=47&s=7
+Hami大聯盟1,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=8
+Hami大聯盟2,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=8
+Hami足球1,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=8
+Hami WBC1,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=8
+Hami體育1,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=8
+Hami體育2,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=8
+愛爾達綜合,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=8
+愛爾達日韓,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=8
+愛爾達影劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=8
+愛爾達寵物運動,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=8
+台視綜合,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=8
+中視菁采,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=8
+靖天中文,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=8
+CATCHPLAY電影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=25&s=8
+中視經典,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=8
+momo綜合,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=8
+非凡商業,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=29&s=8
+華藝中文,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=8
+CN卡通頻道,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=8
+空中英語教室,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=8
+CARTOONITO,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=33&s=8
+Warner TV,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=8
+麥卡貝綜藝,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=35&s=8
+HGTV居家樂活頻道,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=8
+Discovery Asia,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=8
+Discovery科學 SCI,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=8
+Discovery DMAX,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=8
+Discovery EVE,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=8
+BBC_NEWS,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=8
+TVBS NEWS,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=9
+臺視新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=9
+中天新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=9
+TVB翡翠,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=9
+TVB無線新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=9
+TVB Plus,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=9
+TVB翡翠(美加東),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=9
+TVB翡翠(美加西),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=9
+TVB翡翠(歐州),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=9
+TVB翡翠(英國),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=9
+TVB無線新聞(北美),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=9
+香港衛視,http://webcast.hkstv.tv:80/livestream/mutfysrq/playlist.m3u8?hls_ctx=9dl33ad6
+CCTV1綜合,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=10
+CCTV2財經,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=10
+CCTV3綜藝,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=10
+CCTV4中文國際,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=4&s=10
+CCTV5體育,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=10
+CCTV5+體育賽事,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=10
+CCTV6電影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=10
+CCTV7國防軍事,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=10
+CCTV8電視劇,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=9&s=10
+CCTV9紀錄,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=10&s=10
+CCTV10科教,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=10
+CCTV11戲曲,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=10
+CCTV12社會與法,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=13&s=10
+CCTV13新聞,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=14&s=10
+CCTV14少兒,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=15&s=10
+CCTV15音樂,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=10
+CCTV16奧林匹克,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=10
+CCTV17農業農村,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=18&s=10
+CHC影迷电影,http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=952383261
+CHC动作电影,http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=644368714
+CHC家庭影院,http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=644368373
+好萊塢電影,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=113&s=11
+精彩影视,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=45&s=6
+精品剧场,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=46&s=6
+欧美影院,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=47&s=6
+亚洲影院,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=48&s=6
 TVB新闻台,https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
 TVB无线新闻,https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
 凤凰中文,https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
