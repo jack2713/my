@@ -1,21 +1,4 @@
 iptv4,#genre#
-NBA发展联盟 爱荷华狼队 vs 莱克敦中队 - 直播14,https://hello.ooo0ooo.top/live/3965177.m3u8
-NBA发展联盟 爱荷华狼队 vs 莱克敦中队 - 原声28,https://pul-tenm.gkykp.com/live/sd-2-3965177.m3u8?txSecret=62bfe402d5775401e35b5ac910a8e15f&txTime=6B2C3DD0
-意大利超级 国米 vs 拉齐奥 - 直播2,https://hello.ooo0ooo.top/live/4654851.m3u8
-意大利超级 国米 vs 拉齐奥 - 原声10,https://pul-tenm.gkykp.com/live/hd-en-1-4654851.m3u8?txSecret=f1c15e978e594f157f70b95f618ce9f5&txTime=6B2C3DD0
-意大利超级 国米 vs 拉齐奥 - 高清2,https://hello.ooo0ooo.top/play/4654851.m3u8
-欧协杯 罗马SPQR vs 曼雷萨 - 直播9,https://hello.ooo0ooo.top/live/3944498.m3u8
-欧协杯 罗马SPQR vs 曼雷萨 - 原声23,https://pul-tenm.gkykp.com/live/sd-2-3944498.m3u8?txSecret=bd44aab05625676197686413e7b027ec&txTime=6B2C3DD0
-欧协杯 罗马SPQR vs 曼雷萨 - 高清9,https://hello.ooo0ooo.top/play/3944498.m3u8
-欧篮联 博洛尼亚 vs 皇家马德里 - 直播37,https://hello.ooo0ooo.top/live/3926474.m3u8
-欧篮联 博洛尼亚 vs 皇家马德里 - 原声40,https://pul-tenm.gkykp.com/live/sd-2-3926474.m3u8?txSecret=f011afc0d032a2d7f9828bd6cc573eb8&txTime=6B2C3DD0
-欧篮联 博洛尼亚 vs 皇家马德里 - 高清37,https://hello.ooo0ooo.top/play/3926474.m3u8
-英甲 曼斯菲尔德 vs 莱顿东方 - 直播41,https://hello.ooo0ooo.top/live/4562465.m3u8
-英甲 曼斯菲尔德 vs 莱顿东方 - 原声22,https://pul-tenm.gkykp.com/live/sd-1-4562465.m3u8?txSecret=eac1be97fb69fc41dce873b3431e0572&txTime=6B2C3DD0
-英甲 曼斯菲尔德 vs 莱顿东方 - 高清41,https://hello.ooo0ooo.top/play/4562465.m3u8
-葡超 葡萄牙体育 vs 埃斯托里尔 - 直播3,https://hello.ooo0ooo.top/live/4578284.m3u8
-葡超 葡萄牙体育 vs 埃斯托里尔 - 原声14,https://pul-tenm.gkykp.com/live/sd-1-4578284.m3u8?txSecret=f70601e9c4168efe31e0a31c5e0b285d&txTime=6B2C3DD0
-葡超 葡萄牙体育 vs 埃斯托里尔 - 高清3,https://hello.ooo0ooo.top/play/4578284.m3u8
 CCTV1,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 CCTV2,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 CCTV3,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
@@ -1391,6 +1374,7 @@ CCTV卫生健康,https://tv.ygo233.top/relay/ysp-vip-cctvwsjk.m3u8
 大连生活,https://tv.ygo233.top/proxy/dalian-8.m3u8
 大连文体,https://tv.ygo233.top/proxy/dalian-9.m3u8
 辽宁影视剧,https://tv.ygo233.top/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
+辽宁体育休闲,https://tv.ygo233.top/proxy/liaoning-e0bb9a7fd9afa954658bc50d0681cd49.m3u8
 家庭理财,https://tv.ygo233.top/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 金普新闻综合,https://tv.ygo233.top/relay/gdy-1066-1332.m3u8
 广东卫视,https://tv.ygo233.top/proxy/gdtv-43.m3u8
@@ -1438,14 +1422,14 @@ GRTN生活,https://tv.ygo233.top/proxy/gdtv-102.m3u8
 厦视三套,https://tv.ygo233.top/proxy/fjtv-xiamen-18.m3u8
 福州综合,https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 福州生活,https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-漳州新闻综合,https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=472316541797965696
-三明综合,https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=6a99e00d1797965696
-泉州新闻综合,https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=c7e2d0ec1797965696
-南平综合,https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=8a41d0411797965696
-龙岩综合,https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=454aa93a1797965696
-莆田新闻综合,https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=7f49bad21797965696
-平潭综合,https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=dff5814e1797965696
-宁德新闻综合,https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=2402bfb81797965696
+漳州新闻综合,https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=74a924721797987596
+三明综合,https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=b0b22f541797987596
+泉州新闻综合,https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=ec093a781797987596
+南平综合,https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=6ee4a2171797987596
+龙岩综合,https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=345ea8b71797987596
+莆田新闻综合,https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=9c27729c1797987596
+平潭综合,https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=b31f56d51797987596
+宁德新闻综合,https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=2ffd9fac1797987596
 泉州新闻综合,https://tv.ygo233.top/proxy/quanzhou-news-tv.m3u8
 泉州闽南语,https://tv.ygo233.top/proxy/quanzhou-minnan-tv.m3u8
 晋江电视台,https://live.ijjnews.com/jjtv/sd/live.m3u8
@@ -1460,7 +1444,6 @@ GRTN生活,https://tv.ygo233.top/proxy/gdtv-102.m3u8
 尤溪综合,https://tv.ygo233.top/relay/gdy-765-2055.m3u8
 泉港一套,https://tv.ygo233.top/relay/gdy-2333-3708.m3u8
 永春综合,https://tv.ygo233.top/relay/gdy-1792-2311.m3u8
-漳浦综合,https://tv.ygo233.top/relay/gdy-2803-3350.m3u8
 霞浦新闻,https://tv.ygo233.top/relay/gdy-3952-4744.m3u8
 漳州新闻综合,https://tv.ygo233.top/relay/gdy-175-1116.m3u8
 德化电视台,https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
@@ -1553,7 +1536,6 @@ GRTN生活,https://tv.ygo233.top/proxy/gdtv-102.m3u8
 仙居新闻综合,https://tv.ygo233.top/relay/gdy-1603-2515.m3u8
 新昌新闻,https://tv.ygo233.top/relay/gdy-1361-2840.m3u8
 新昌生活,https://tv.ygo233.top/relay/gdy-1362-2840.m3u8
-奉化新闻综合,https://tv.ygo233.top/relay/gdy-3152-3512.m3u8
 安吉新闻综合,https://tv.ygo233.top/relay/gdy-1499-1253.m3u8
 金华新闻综合,https://tv.ygo233.top/relay/gdy-3711-4099.m3u8
 义乌新闻,https://tv.ygo233.top/relay/gdy-1796-3071.m3u8
@@ -1579,6 +1561,8 @@ GRTN生活,https://tv.ygo233.top/proxy/gdtv-102.m3u8
 青岛影视,https://tv.ygo233.top/proxy/qingdao-3.m3u8
 青岛都市,https://tv.ygo233.top/proxy/qingdao-4.m3u8
 淄博新闻综合,https://tv.ygo233.top/relay/gdy-2308-3185.m3u8
+菏泽一套,https://tv.ygo233.top/relay/gdy-3492-4042.m3u8
+菏泽二套,https://tv.ygo233.top/relay/gdy-3493-4042.m3u8
 湖南经视,https://tv.ygo233.top/proxy/mgtv-280.m3u8
 湖南娱乐,https://tv.ygo233.top/proxy/mgtv-344.m3u8
 湖南电影,https://tv.ygo233.top/proxy/mgtv-221.m3u8
@@ -1849,6 +1833,7 @@ CHC家庭,https://lihi3.cc/uLeTa
 湖南卫视,https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 浙江卫视,https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 江苏卫视,http://8.138.7.223/tv/jsws4k.php
+贵州卫视4K,https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 甘肃卫视,http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
 深圳卫视,http://livepull-tcyzb.sztv.com.cn/4KBack.m3u8
 延边卫视,https://srs.iyb983.cn/video/CYS/index.m3u8
@@ -1969,9 +1954,6 @@ JET綜合HD,http://50.7.38.210:8072/jet/playlist.m3u8?tid=mcf8bbea8e5a04&ct=1172
 中天新聞,http://50.7.38.210:8072/ctinews/playlist.m3u8
 中天亞洲台,http://live.yiwo.uk:50002/index.m3u8?pid=4gtv-4gtv109&sd=1080&proxy=false&token=yiwo
 衛視電影台,https://tvbox.catvod.com/aliiptv/live/xkws.m3u8?h=2d40861ba19d09a657ef64afe0a8564f&e=1798179059
-八大娛樂台,https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
-美亞電影台,https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
-民視旅遊台,https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
 民視新聞HD,http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=20942af899eaa58ebf0bff8a7e9ce46b
 TVBS新聞HD,http://50.7.38.210:8072/tvbs_n/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=aeb784b1c69b56b185406e99a456d29d
 TVBS HD,http://50.7.38.210:8072/tvbs/playlist.m3u8
@@ -2010,6 +1992,29 @@ MTV,http://50.7.38.210:8072/mtvhd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=117226
 Astro AEC,https://lihi.cc/jDIHU
 Astro 歡喜台,https://lihi.cc/mg1P5
 愛奇藝,https://lihi.cc/Mqt7J
+台視,https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
+中視,https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
+民視,https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
+公視,https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
+中視新聞,https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
+華視新聞,https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
+民視新聞台,https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
+TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
+鳳凰香港台,https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
+八大綜合台,https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
+中天娛樂台,https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
+民視台灣台,https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
+民視綜藝台,https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
+民視旅遊台,https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
+東森洋片台,https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
+東森電影台,https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
+緯來電影台,https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
+靖天電影台,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
+靖天資訊台,https://hrtv.118138.xyz/hr/6Z2W5aSp6LWE6K6v.m3u8
+TVB經典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
+美食星球,https://hrtv.118138.xyz/hr/576O6aOf5pif55CD.m3u8
+美亞電影台,https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
+八大娛樂台,https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
 台視HD,https://cc.qquu.bid/nas2-hotel/stream/live1047.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 中視HD,https://cc.qquu.bid/nas2-hotel/stream/live1048.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 華視HD,https://cc.qquu.bid/nas2-hotel/stream/live1049.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
