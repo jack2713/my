@@ -472,7 +472,7 @@ class TVSourceProcessor:
             ("http://wangziduoqing.com/yuan/zb.txt", "yuan", "2"),
             ("https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt", "test", "1"),
             ("http://206.187.210.30/sf/yt.php?getlist=proxy", "YTDS", "2"),
-            ("http://62.210.89.250:24696/?list=txt", "rh", "2"),
+            #("http://62.210.89.250:24696/?list=txt", "rh", "2"),
             ("https://raw.githubusercontent.com/swhtv/1/refs/heads/main/swtvlive", "swtv", "1"),
             ("https://raw.githubusercontent.com/pattry/iptv-action/refs/heads/master/output/ipv4/result.txt", "PT", "1"),
         ]
