@@ -158,6 +158,7 @@ if __name__ == "__main__":
         ("https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u","测试"),
         ("https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/GNTV.m3u","测试"),
         ("https://paste.rs/IALXI","IALXI"),
+        ("https://raw.githubusercontent.com/allanaaaaa111/fongmi-live-hd/refs/heads/main/live_hd.m3u","HD"),
     ]
 
     output_file_path = "TMP/m3utotxt.txt"
