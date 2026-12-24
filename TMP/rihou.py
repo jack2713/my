@@ -65,7 +65,7 @@ RULE_SETS: Dict[str, Dict] = {
         "name": "轻度（不做段排除，只清推广行）",
         "exclude_sections": ["明星","移动","联通","内网","酒店","体育","随机",],
         "exclude_lines": [
-            "盗源", "打赏", "购买", "shorturl", "更新", "group", "合集","bobohome.ignorelist.com","bztv.tvbus.cc","iptv.raind.fun",
+            "盗源", "打赏", "购买", "shorturl", "更新", "group", "合集","bobohome.ignorelist.com","bztv.tvbus.cc","iptv.raind.fun","会员",
         ],
     },
 }
@@ -475,6 +475,7 @@ class TVSourceProcessor:
             #("http://62.210.89.250:24696/?list=txt", "rh", "2"),
             ("https://raw.githubusercontent.com/swhtv/1/refs/heads/main/swtvlive", "swtv", "1"),
             ("https://raw.githubusercontent.com/pattry/iptv-action/refs/heads/master/output/ipv4/result.txt", "PT", "1"),
+            ("https://raw.githubusercontent.com/jack2713/my/refs/heads/main/TMP/dszb.txt","不稳定","2"),
         ]
 
         print(f"源URL: {len(urls)}个配置项")
