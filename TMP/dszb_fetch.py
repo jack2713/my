@@ -2,17 +2,14 @@
 # -*- coding: utf-8 -*-
 """
 DSZB / DIYP 直播源抓取脚本（GitHub Actions 版）
-
 流程：
   1. 请求配置分发地址，解析服务器 host
   2. POST /data.php?tm 获取加密文本
   3. 按 NativeCrypto.decryptData 规则拆分 key / 密文 / IV
   4. AES-128-CBC 解密 + 去 PKCS7 填充（纯 Python 实现，无需第三方加密库）
-  5. 还原换行，解析频道分类与频道地址
-  6. 校验通过后写入 TMP/直播源列表.txt
-
-输出：仅 TMP/直播源列表.txt（IPTV 分类格式）
-
+  5. 还原换行，清理 #genre# 行的下划线后缀
+  6. 解析频道分类与频道地址，校验后写入 TMP/dszb.txt
+输出：仅 TMP/dszb.txt（IPTV 分类格式）
 用法：
   python dszb_fetch.py              # 正常抓取
   python dszb_fetch.py --check      # 只检查服务端数据版本
@@ -53,9 +50,11 @@ CONFIG = {
     "user_agent": "okhttp/3.12.0",
     "timeout": 25,
     "retries": 3,
-    # 输出：仓库根目录下的 TMP/直播源列表.txt（相对路径以仓库根为准，不是脚本所在目录）
+    # 输出：仓库根目录下的 TMP/dszb.txt（相对路径以仓库根为准，不是脚本所在目录）
     "output_dir": "TMP",
     "output_name": "dszb.txt",
+    # #genre# 行段名含下划线时，去掉下划线及其后内容（我的收藏_7212 -> 我的收藏）
+    "strip_genre_underscore": True,
     # 校验下限
     "min_channels": 50,
     "required_categories": ["央视频道"],
@@ -296,6 +295,40 @@ def decrypt_payload(text):
     return plain
 
 
+def clean_genre_lines(plain):
+    """
+    #genre# 行如果段名带下划线后缀（如 我的收藏_7212、会员频道1_7212），
+    去掉下划线及其后的内容，只保留下划线前的段名。
+    其他行原样保留，行序不变。
+    """
+    if not CONFIG["strip_genre_underscore"]:
+        return plain
+
+    out = []
+    changed = 0
+    for line in plain.split("\n"):
+        if "#genre#" not in line:
+            out.append(line)
+            continue
+
+        body, _, tail = line.partition("#genre#")
+        name = body.strip().rstrip(",").strip()
+        raw_name = name
+        if "_" in name:
+            candidate = name.split("_", 1)[0].strip()
+            # 下划线前为空时保留原名，避免产生空分类
+            if candidate:
+                name = candidate
+                changed += 1
+        if name != raw_name:
+            log(f"分类名去后缀：{raw_name} -> {name}")
+        out.append(f"{name},#genre#{tail}")
+
+    if changed:
+        log(f"共清理 {changed} 个含下划线的分类名")
+    return "\n".join(out)
+
+
 def parse_channels(plain):
     """解析 IPTV 文本。段名只取 #genre# 之前的部分，忽略其后的附加参数。"""
     categories = []
@@ -415,6 +448,7 @@ def main():
 
     text = fetch_encrypted(session, host)
     plain = decrypt_payload(text)
+    plain = clean_genre_lines(plain)
     categories, rows = parse_channels(plain)
     validate(categories, rows)
     path, size = write_txt(plain)
