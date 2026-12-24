@@ -30,19 +30,30 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests
 
+      # 脚本放仓库根或 TMP/ 都能跑
       - name: Run dszb_fetch.py
         run: |
-          python TMP/dszb_fetch.py
+          if [ -f "dszb_fetch.py" ]; then
+            SCRIPT="dszb_fetch.py"
+          elif [ -f "TMP/dszb_fetch.py" ]; then
+            SCRIPT="TMP/dszb_fetch.py"
+          else
+            echo "❌ 未找到 dszb_fetch.py"
+            exit 1
+          fi
+          echo "使用脚本：$SCRIPT"
+          echo "工作目录：$GITHUB_WORKSPACE"
+          python "$SCRIPT"
 
       - name: Check output file
         run: |
-          if [ ! -f "TMP/dszb.txt" ]; then
-            echo "❌ TMP/dszb.txt 未生成"
+          if [ ! -f "TMP/直播源列表.txt" ]; then
+            echo "❌ TMP/直播源列表.txt 未生成"
             ls -la TMP/ || true
             exit 1
           fi
-          echo "✅ TMP/dszb.txt 已生成"
-          echo "行数: $(wc -l < "TMP/dszb.txt")"
+          echo "✅ TMP/直播源列表.txt 已生成"
+          echo "行数: $(wc -l < "TMP/直播源列表.txt")"
 
       - name: Commit changes
         run: |
@@ -63,3 +74,4 @@ jobs:
           name: dszb-playlist-${{ github.run_id }}
           path: TMP/dszb.txt
           retention-days: 7
+          if-no-files-found: warn
