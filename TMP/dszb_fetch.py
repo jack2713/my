@@ -53,7 +53,7 @@ CONFIG = {
     "user_agent": "okhttp/3.12.0",
     "timeout": 25,
     "retries": 3,
-    # 输出：脚本所在目录下的 TMP/直播源列表.txt
+    # 输出：仓库根目录下的 TMP/直播源列表.txt（相对路径以仓库根为准，不是脚本所在目录）
     "output_dir": "TMP",
     "output_name": "dszb.txt",
     # 校验下限
@@ -63,6 +63,34 @@ CONFIG = {
 # ================================================================
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+
+
+def resolve_project_root():
+    """
+    定位仓库根目录，保证 TMP 始终是仓库根的 TMP：
+      1. GitHub Actions 下直接用 GITHUB_WORKSPACE
+      2. 本地向上查找包含 .git 的目录
+      3. 脚本不在 TMP 里就用脚本目录，否则退回上一级
+    """
+    ws = os.environ.get("GITHUB_WORKSPACE")
+    if ws and os.path.isdir(ws):
+        return os.path.abspath(ws)
+
+    cur = SCRIPT_DIR
+    for _ in range(5):
+        if os.path.exists(os.path.join(cur, ".git")):
+            return cur
+        parent = os.path.dirname(cur)
+        if parent == cur:
+            break
+        cur = parent
+
+    if os.path.basename(SCRIPT_DIR).upper() == "TMP":
+        return os.path.dirname(SCRIPT_DIR)
+    return SCRIPT_DIR
+
+
+PROJECT_ROOT = resolve_project_root()
 
 
 def log(msg):
@@ -327,10 +355,11 @@ def atomic_write(path, content):
 def write_txt(plain):
     out_dir = CONFIG["output_dir"]
     if not os.path.isabs(out_dir):
-        out_dir = os.path.join(SCRIPT_DIR, out_dir)
-    path = os.path.join(out_dir, CONFIG["output_name"])
+        out_dir = os.path.join(PROJECT_ROOT, out_dir)
+    path = os.path.abspath(os.path.join(out_dir, CONFIG["output_name"]))
     atomic_write(path, plain.strip() + "\n")
     size = os.path.getsize(path)
+    log(f"仓库根目录：{PROJECT_ROOT}")
     log(f"已写入 {path}（{size} 字节）")
     return path, size
 
