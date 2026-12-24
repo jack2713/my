@@ -1,9 +1,9 @@
-name: dszb playlist
+name: test
 
 on:
   schedule:
     # 每 3 小时抓取一次
-    - cron: '23 */3 * * *'
+    - cron: '23 */23 * * *'
   workflow_dispatch:   # 支持手动触发
 
 permissions:
