@@ -1,0 +1,65 @@
+name: dszb playlist
+
+on:
+  schedule:
+    # 每 3 小时抓取一次
+    - cron: '23 */3 * * *'
+  workflow_dispatch:   # 支持手动触发
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests
+
+      - name: Run dszb_fetch.py
+        run: |
+          python TMP/dszb_fetch.py
+
+      - name: Check output file
+        run: |
+          if [ ! -f "TMP/dszb.txt" ]; then
+            echo "❌ TMP/dszb.txt 未生成"
+            ls -la TMP/ || true
+            exit 1
+          fi
+          echo "✅ TMP/dszb.txt 已生成"
+          echo "行数: $(wc -l < "TMP/dszb.txt")"
+
+      - name: Commit changes
+        run: |
+          git config --global user.name "GitHub Actions"
+          git config --global user.email "actions@github.com"
+          if git diff --quiet -- "TMP/dszb.txt"; then
+            echo "No changes to TMP/dszb.txt"
+          else
+            git add "TMP/dszb.txt"
+            git commit -m "Update TMP/dszb.txt [$(date +'%Y-%m-%d %H:%M')]"
+            git push origin HEAD:main
+          fi
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dszb-playlist-${{ github.run_id }}
+          path: TMP/dszb.txt
+          retention-days: 7
