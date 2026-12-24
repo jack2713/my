@@ -47,13 +47,13 @@ jobs:
 
       - name: Check output file
         run: |
-          if [ ! -f "TMP/直播源列表.txt" ]; then
-            echo "❌ TMP/直播源列表.txt 未生成"
+          if [ ! -f "TMP/dszb.txt" ]; then
+            echo "❌ TMP/dszb.txt 未生成"
             ls -la TMP/ || true
             exit 1
           fi
-          echo "✅ TMP/直播源列表.txt 已生成"
-          echo "行数: $(wc -l < "TMP/直播源列表.txt")"
+          echo "✅ TMP/dszb.txt 已生成"
+          echo "行数: $(wc -l < "TMP/dszb.txt")"
 
       - name: Commit changes
         run: |
