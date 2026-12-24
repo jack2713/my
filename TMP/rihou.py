@@ -127,7 +127,7 @@ def extract_genre_name(line: str) -> str:
       `抖音K歌,#genre#,DE=3`    -> `抖音K歌`
     """
     name = line.split(GENRE, 1)[0].strip()
-    return name.strip(",").strip()
+    return name.strip(",").strip().replace("_", "")
 
 
 class Deduplicator:
