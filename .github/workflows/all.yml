@@ -228,6 +228,7 @@ jobs:
           TMP/169.txt
           TMP/getnew.txt
           TMP/hack.txt
+          TMP/dszb.txt
           TMP/rihou.txt
           zubo.txt
         retention-days: 7
