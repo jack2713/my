@@ -172,7 +172,7 @@ def main():
         #'https://raw.githubusercontent.com/WangMCweijia/m3u-auto/refs/heads/main/out/live.txt',
         'https://raw.githubusercontent.com/jack2713/my/refs/heads/main/TMP/m3utotxt.txt',
         'https://raw.githubusercontent.com/jack2713/my/refs/heads/main/TMP/dy01.txt',
-        'https://raw.githubusercontent.com/jack2713/my/refs/heads/main/TMP/m3utotxtnew.txt',
+        'https://raw.githubusercontent.com/jack2713/my/refs/heads/main/TMP/m3utotextnew.txt',
         'https://raw.githubusercontent.com/jack2713/my/refs/heads/main/zubo.txt',
         #'https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interfaceTXT.txt',
         'https://raw.githubusercontent.com/jack2713/my/refs/heads/main/TMP/rihou.txt',
