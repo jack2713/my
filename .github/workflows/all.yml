@@ -50,6 +50,7 @@ jobs:
           TMP/hack.py \
           TMP/rihou.py \
           TMP/zubo.py \
+          TMP/dszb_fetch.py \
           fetch_streams.py
         do
           if [ -f "$f" ]; then
@@ -104,6 +105,13 @@ jobs:
         echo "Running TMP/hack.py..."
         python TMP/hack.py
         echo "TMP/hack.py completed."
+    
+    - name: Run TMP/dszb_fetch.py
+      continue-on-error: true
+      run: |
+        echo "Running TMP/dszb_fetch.py..."
+        python TMP/dszb_fetch.py
+        echo "TMP/dszb_fetch.py completed."
 
     - name: Run TMP/rihou.py
       continue-on-error: true
@@ -118,6 +126,7 @@ jobs:
         echo "Running TMP/zubo.py..."
         python TMP/zubo.py
         echo "TMP/zubo.py completed."
+        
 
     # 9. 检查中间输出文件
     - name: Check generated files
@@ -130,6 +139,7 @@ jobs:
           TMP/169.txt \
           TMP/getnew.txt \
           TMP/hack.txt \
+          TMP/dszb.txt \
           TMP/rihou.txt \
           zubo.txt
         do
@@ -153,6 +163,7 @@ jobs:
           TMP/169.txt \
           TMP/getnew.txt \
           TMP/hack.txt \
+          TMP/dszb.txt \
           TMP/rihou.txt \
           zubo.txt
         do
