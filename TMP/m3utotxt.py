@@ -159,12 +159,13 @@ if __name__ == "__main__":
         ("https://raw.githubusercontent.com/YueChan/Live/refs/heads/main/GNTV.m3u","测试"),
         ("https://paste.rs/IALXI","IALXI"),
         ("https://raw.githubusercontent.com/allanaaaaa111/fongmi-live-hd/refs/heads/main/live_hd.m3u","HD"),
+        ("http://39.108.121.82:7004/","YSP"),
     ]
 
     output_file_path = "TMP/m3utotxt.txt"
 
     # 组过滤：源内 group-title 命中这些词的整组丢弃
-    GROUP_FILTER_KEYWORDS = ["节点", "免費", "四季", "TG", "梯", "内网", "赛事", "移动", "直播","日本","收藏"]
+    GROUP_FILTER_KEYWORDS = ["节点", "免費", "四季", "TG", "梯", "内网", "赛事", "移动", "直播","日本","收藏","公告","体育","iPanda","景观","风景"]
 
     # 行过滤：tvg-name / 显示名 / EXTINF 整行 / URL 任一命中即丢弃
     LINE_FILTER_KEYWORDS = ["更新", "yshipin", "baheyi","jdshipin","mursor.ottiptv.cc","24/7"]
