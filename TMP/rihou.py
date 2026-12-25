@@ -43,7 +43,7 @@ OUTPUT_NAME = "rihou.txt"
 # 全局排除关键词定义（用于分类排除）
 EXCLUDE_KEYWORDS = [
     "DJ", "加入", "(内)", "韩剧", "专用", "好野", "电台", "定制", "梯", "TG", "三网2", "NBA", "直播", "四季", "内网", "测试", "更新","移动","联通","虎牙","斗鱼","YY","电台",
-    "私密","點播","广播",
+    "私密","點播","广播","广场舞","动感"
 ]
 
 # 行内容过滤关键词
@@ -476,6 +476,7 @@ class TVSourceProcessor:
             ("https://raw.githubusercontent.com/swhtv/1/refs/heads/main/swtvlive", "swtv", "1"),
             ("https://raw.githubusercontent.com/pattry/iptv-action/refs/heads/master/output/ipv4/result.txt", "PT", "1"),
             ("https://raw.githubusercontent.com/jack2713/my/refs/heads/main/TMP/dszb.txt","不稳定","2"),
+            ("http://smzb.bypbwxx.top/zhibo/shengma/%E7%A5%9E%E9%A9%AC99%E7%9B%B4%E6%92%AD.txt","smzb","1"),
         ]
 
         print(f"源URL: {len(urls)}个配置项")
