@@ -160,6 +160,7 @@ if __name__ == "__main__":
         ("https://paste.rs/IALXI","IALXI"),
         ("https://raw.githubusercontent.com/allanaaaaa111/fongmi-live-hd/refs/heads/main/live_hd.m3u","HD"),
         ("http://39.108.121.82:7004/","YSP"),
+        ("https://raw.githubusercontent.com/dickens0904/crab-tv-live/refs/heads/main/merged.m3u","蟹老板TV"),
     ]
 
     output_file_path = "TMP/m3utotxt.txt"
