@@ -12093,7 +12093,28 @@ SW-華哥TV|BBC Food,https://jmp2.uk/stvp-CABD1200010LE
 SW-華哥TV|wild tv,https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476/variant/22100055.m3u8
 SW-華哥TV|TNT,https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
 SW-華哥TV|The design network,https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlistR240p.m3u8
+SW-華哥TV|AFN,http://50.7.38.210:8072/afc_twn/playlist.m3u8
+SW-華哥TV|TLC,http://50.7.38.210:8072/tlc_twn/playlist.m3u8
+SW-華哥TV|Global Trekker,http://50.7.38.210:8072/Natgeo/playlist.m3u8
+SW-華哥TV|CIS,http://50.7.38.210:8072/ci_twn/playlist.m3u8
+SW-華哥TV|BBC Earth,http://50.7.38.210:8072/bbcearth_twn/playlist.m3u8
+SW-華哥TV|BBC lifestyle,http://50.7.38.210:8072/bbclifestyle_twn/playlist.m3u8
+SW-華哥TV|Love Nature,http://50.7.38.210:8072/Natgeowild/playlist.m3u8
+SW-華哥TV|HGTV,http://50.7.38.210:8072/HGTV/playlist.m3u8
+SW-華哥TV|History,http://50.7.38.210:8072/History/playlist.m3u8
+SW-華哥TV|Animax,http://50.7.38.210:8072/Animax/playlist.m3u8
 SW-華哥TV|Investigation Discovery East,http://4.30.180.36:8420/investigationdiscovery/index.m3u8?token=test
+SW-華哥TV|amc,http://50.7.38.210:8072/starmoviesgold_twn/playlist.m3u8
+SW-華哥TV|WarnerTV,http://50.7.38.210:8072/WarnerTV/playlist.m3u8
+SW-華哥TV|Thrill,http://50.7.38.210:8072/Thrill/playlist.m3u8
+SW-華哥TV|BOO,http://50.7.38.210:8072/Boo/playlist.m3u8
+SW-華哥TV|TVN Movie,http://50.7.38.210:8072/Tvnmovie/playlist.m3u8
+SW-華哥TV|HBO,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8
+SW-華哥TV|HBO Hits,http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
+SW-華哥TV|HBO FA,http://50.7.38.210:8072/fyi_twn/playlist.m3u8
+SW-華哥TV|HBO 原创,http://50.7.38.210:8072/Hbosignature/playlist.m3u8
+SW-華哥TV|AXN,http://50.7.38.210:8072/axn_twn/playlist.m3u8
+SW-華哥TV|CINEMAX,http://50.7.38.210:8072/cinemax_twn/playlist.m3u8
 SW-華哥TV|Womens_Sports_Network,https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network480.m3u8
 SW-華哥TV|world fishing,https://fms.premio.link/fishingtv/tracks-v5a1/mono.m3u8
 SW-華哥TV|fishing,https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/d5e6bad6-9955-4397-b1ad-0fbf0d1eb54b/2.m3u8
@@ -12356,6 +12377,20 @@ SW-SPORT体育|MLB Channel,https://jmp2.uk/stvp-CA1400001PI
 SW-SPORT体育|Stadium,https://jmp2.uk/stvp-USAJ3504705A
 SW-SPORT体育|PFL,https://jmp2.uk/stvp-CA3500003OX
 SW-SPORT体育|PGA Tour,https://jmp2.uk/stvp-GB300036IM#https://jmp2.uk/stvp-CA1300004QB
+SW-SPORT体育|爱尔达体育1,http://50.7.38.210:8072/eltasport1_twn/playlist.m3u8
+SW-SPORT体育|爱尔达体育2,http://50.7.38.210:8072/eltasport2_twn/playlist.m3u8
+SW-SPORT体育|爱尔达体育3,http://50.7.38.210:8072/eltasport3_twn/playlist.m3u8
+SW-SPORT体育|爱尔达体育4,http://50.7.38.210:8072/natgeowild_twn/playlist.m3u8
+SW-SPORT体育|博斯高球1,http://50.7.38.210:8072/bosigolf1_twn/playlist.m3u8
+SW-SPORT体育|博斯高球2,http://50.7.38.210:8072/bosigolf2_twn/playlist.m3u8
+SW-SPORT体育|博斯运动1,http://50.7.38.210:8072/bosisport1_twn/playlist.m3u8
+SW-SPORT体育|博斯运动2,http://50.7.38.210:8072/bosisport2_twn/playlist.m3u8
+SW-SPORT体育|博斯网球,http://50.7.38.210:8072/bositennis_twn/playlist.m3u8
+SW-SPORT体育|ELEVENⅠ,http://50.7.38.210:8072/golfchannel_twn/playlist.m3u8
+SW-SPORT体育|WWE,http://50.7.38.210:8072/Wwe/playlist.m3u8
+SW-SPORT体育|SPOTV,http://31.43.191.125:8080/restream/restream/34607
+SW-SPORT体育|sky sport,http://167.88.62.43:64023/0.ts
+SW-SPORT体育|sbs sport,http://167.88.62.43:64029/0.ts
 SW-SPORT体育|Pluto TV Motor,https://jmp2.uk/stvp-GBAI5000001A
 SW-SPORT体育|RYZ Sports Network,https://jmp2.uk/stvp-CA3900001GT
 SW-SPORT体育|Salto Ostacoli,https://jmp2.uk/stvp-ITBC3000007XK
@@ -14960,13 +14995,15 @@ thailan泰国|DLTV13,https://cdn-live.dltv.ac.th/smil:origin03-dltv-13-adaptive.
 thailan泰国|DLTV14,https://cdn-live.dltv.ac.th/smil:origin03-dltv-14-adaptive.smil/chunklist_b3128000_slth.m3u8
 thailan泰国|DLTV15,https://cdn-live.dltv.ac.th/smil:origin03-dltv-15-adaptive.smil/chunklist_b3128000_slth.m3u8
 thailan泰国|HalalTV,https://vdo.plathong.net/Halaltv/Halaltv/playlist.m3u8
-Vietnam越南|VTV2 HD,http://125hvt.ddns.net:21585/vtv2/tracks-v1a1/mono.m3u8
-Vietnam越南|VTV3 HD,http://125hvt.ddns.net:21585/vtv3/tracks-v1a1/mono.m3u8
-Vietnam越南|VTV4 HD,http://125hvt.ddns.net:21585/vtv4/tracks-v1a1/mono.m3u8
 Vietnam越南|Thái Nguyên TV,https://streaming.thainguyentv.vn/hls/livestream.m3u8
-Vietnam越南|Cao Bằng TV,https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8
-Vietnam越南|ON Movies,https://ec03-pop1-hlc.tv360.vn/bpk-token/grz54vtuthnfm6o4yuedk466ky2hhxsw/bpk-tv/346/output/346-audio_208000_eng_iv_5=206000-video_iv_5=5256400.m3u8
 Vietnam越南|TVB Vietnam,https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/cb5735176570678684c83d61cef84982847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a8704cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7ffb75c17d939f0e2011c9d2647fa83439fd501e981d40883408427a747cbc0f48ada1681e4205293768a8ba2c54007fba358d1af7eb7d49b6d38ee0942243074966e17632c46eb694c4eecf78b9e68fa01c78a24fb105f68c9002df659be63a51ba9e947aca1f9ad2ad6a137a62903088e9fc7a5f52132af6ff4e88cb71050cddc463d2fac1c12221f0ad775ee34fdf701d241bc3987c95757e19c408994b182a0848258932bdec8ce555c28414e0b188f51ae9b228e678d38e0f91a2f584253beda7bf0c6880e7e3214c6b757da454fe29b93d58b477beb700b56ed57dc592e65d87b392fb263aacc7c24a20e3ea81971bb543c8b47bc9f29f6acd4ac4618bdccc84ffa20bee05c9ca64cf9236c1931b2f42d4d4c032883b9285e660bb62f8ee4c3ef730617ffb79caeb234163379460242db98a41afda9cf261a1ac42956437c02189b0196249f37400e2ac609c0ee6e5080152a39e9b7353f0e3f76a96c564961ac42495bbb296fdcb0f6f0d8b8c99bf9a5/43/1920x1080_4715744/index.m3u8
+Vietnam越南|Nghệ An TV,https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8
+Vietnam越南|Dien Bien TV,https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8
+Vietnam越南|Cần Thơ TV1,https://live.canthotv.vn/live/tv/chunklist_w436948079.m3u8
+Vietnam越南|Lào Cai TV,https://live.baolaocai.vn/channel2/stream.m3u8
+Vietnam越南|ON Kids,http://eja.tv/?play=764542649ab61a4a4e71db46a7b38d48b9598f47237e41b8455f93409258c6d4
+Vietnam越南|Đắk Lắk TV,https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
+Vietnam越南|Dong Nai TV 2,https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8
 Vietnam越南|SCTV11,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/playlist_720p.m3u8
 Vietnam越南|SCTV12,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv12/playlist_720p.m3u8
 Vietnam越南|SCTV13,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv13/playlist_720p.m3u8
@@ -14977,19 +15014,6 @@ Vietnam越南|SCTV17,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv17/pla
 Vietnam越南|SCTV18,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/playlist_720p.m3u8
 Vietnam越南|SCTV19,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv19/playlist_720p.m3u8
 Vietnam越南|SCTV20,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/playlist_720p.m3u8
-Vietnam越南|ON Vie Drama,http://dvrfl05.bozztv.com/vch_vchannel18/tracks-v1a1/mono.m3u8
-Vietnam越南|ON O2TV,https://freem3u.xyz/api/live/play.m3u8?vid=136
-Vietnam越南|Nghệ An TV,https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8
-Vietnam越南|Tra Vinh TV,https://freem3u.xyz/api/live/play.m3u8?vid=91
-Vietnam越南|ON Style TV,https://freem3u.xyz/api/live/play.m3u8?vid=184
-Vietnam越南|HTV Sports,https://pop14-ec2-ateme.tv360.vn/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzODUzMTg2Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy8zMDQvSExTX0NsZWFuX01ITl8ycy8iLCJzZXNzaW9uX2Nkbl9pZCI6ImUwM2Q0NGNiNzFiZTk0MDUiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE3Mi4yNC4xNzMuMTk2Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiIxMzciLCJzb3VyY2VzIjpbNDk1XX0=.7kA9Ii_Wv-fHnPJz5R-11LI-29kidbTGelfbccnmV-Q46cHy18h7CFFOPNgYZBmO4ZEUFlrQvHnn4NS9x0ropA==/live/eds/304/HLS_Clean_MHN_2s/index.m3u8?uid=19680
-Vietnam越南|Dien Bien TV,https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8
-Vietnam越南|Cần Thơ TV1,https://live.canthotv.vn/live/tv/chunklist_w436948079.m3u8
-Vietnam越南|Lào Cai TV,https://live.baolaocai.vn/channel2/stream.m3u8
-Vietnam越南|ON Kids,http://eja.tv/?play=764542649ab61a4a4e71db46a7b38d48b9598f47237e41b8455f93409258c6d4
-Vietnam越南|Đắk Lắk TV,https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
-Vietnam越南|Đồng Nai 1,http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8
-Vietnam越南|Dong Nai TV 2,https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8
 
 PT,#genre#
 央视|CCTV1,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
